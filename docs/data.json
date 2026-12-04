@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T11:40:24+00:00",
- "date": "2026-12-04",
- "weekday": "Friday",
+ "generated": "2026-12-04T18:18:25+00:00",
+ "date": "2026-12-05",
+ "weekday": "Saturday",
  "week": 49,
  "title": "APAC Cyber Insight",
  "tagline": "Compliance, threat, industry and customer signals across Asia Pacific, rebuilt every morning.",
@@ -16,20 +16,20 @@
  "kpis": [
   {
    "label": "Policy and regulatory updates",
-   "value": 139,
-   "delta": -16,
+   "value": 138,
+   "delta": -14,
    "note": "last 7 days"
   },
   {
    "label": "Actively exploited vulnerabilities",
    "value": 6,
-   "delta": -9,
+   "delta": 0,
    "note": "added to CISA KEV, 7 days"
   },
   {
    "label": "APAC threat stories",
-   "value": 76,
-   "delta": 24,
+   "value": 66,
+   "delta": 13,
    "note": "naming an APAC country, last 7 days"
   },
   {
@@ -43,50 +43,50 @@
   {
    "code": "IN",
    "name": "India",
-   "score": 71,
+   "score": 69,
    "band": "Elevated",
-   "threat": 10,
-   "compliance": 56,
-   "industry": 37,
+   "threat": 8,
+   "compliance": 60,
+   "industry": 33,
    "customer": 0,
-   "total": 103,
-   "delta": 8
+   "total": 101,
+   "delta": 1
   },
   {
    "code": "KR",
    "name": "South Korea",
    "score": 46,
    "band": "Active",
-   "threat": 19,
+   "threat": 17,
    "compliance": 1,
-   "industry": 13,
+   "industry": 11,
    "customer": 0,
-   "total": 33,
-   "delta": 12
+   "total": 29,
+   "delta": 3
   },
   {
    "code": "JP",
    "name": "Japan",
    "score": 45,
    "band": "Active",
-   "threat": 17,
+   "threat": 15,
    "compliance": 1,
    "industry": 20,
    "customer": 0,
-   "total": 38,
+   "total": 36,
    "delta": -6
   },
   {
    "code": "AU",
    "name": "Australia",
-   "score": 39,
+   "score": 37,
    "band": "Active",
-   "threat": 11,
-   "compliance": 11,
-   "industry": 11,
-   "customer": 3,
-   "total": 36,
-   "delta": 0
+   "threat": 10,
+   "compliance": 10,
+   "industry": 12,
+   "customer": 2,
+   "total": 34,
+   "delta": -2
   },
   {
    "code": "SG",
@@ -94,47 +94,47 @@
    "score": 30,
    "band": "Active",
    "threat": 4,
-   "compliance": 12,
+   "compliance": 11,
    "industry": 9,
-   "customer": 7,
-   "total": 32,
-   "delta": 11
+   "customer": 10,
+   "total": 34,
+   "delta": 10
   },
   {
    "code": "VN",
    "name": "Vietnam",
-   "score": 23,
+   "score": 19,
    "band": "Quiet",
-   "threat": 6,
+   "threat": 5,
    "compliance": 8,
    "industry": 0,
-   "customer": 4,
-   "total": 18,
-   "delta": 9
+   "customer": 3,
+   "total": 16,
+   "delta": 2
   },
   {
    "code": "PH",
    "name": "Philippines",
-   "score": 21,
+   "score": 18,
    "band": "Quiet",
-   "threat": 5,
-   "compliance": 15,
+   "threat": 4,
+   "compliance": 14,
    "industry": 2,
    "customer": 0,
-   "total": 22,
-   "delta": 16
+   "total": 20,
+   "delta": 10
   },
   {
    "code": "MY",
    "name": "Malaysia",
-   "score": 17,
+   "score": 14,
    "band": "Quiet",
    "threat": 1,
-   "compliance": 20,
+   "compliance": 19,
    "industry": 2,
-   "customer": 1,
-   "total": 24,
-   "delta": -3
+   "customer": 0,
+   "total": 22,
+   "delta": -6
   },
   {
    "code": "ID",
@@ -146,31 +146,19 @@
    "industry": 1,
    "customer": 1,
    "total": 14,
-   "delta": 1
+   "delta": -1
   },
   {
    "code": "TH",
    "name": "Thailand",
-   "score": 9,
+   "score": 8,
    "band": "Quiet",
    "threat": 1,
-   "compliance": 6,
+   "compliance": 5,
    "industry": 3,
    "customer": 1,
-   "total": 11,
-   "delta": 5
-  },
-  {
-   "code": "LK",
-   "name": "Sri Lanka",
-   "score": 4,
-   "band": "Quiet",
-   "threat": 1,
-   "compliance": 0,
-   "industry": 2,
-   "customer": 1,
-   "total": 4,
-   "delta": 2
+   "total": 10,
+   "delta": 3
   },
   {
    "code": "HK",
@@ -182,7 +170,19 @@
    "industry": 6,
    "customer": 0,
    "total": 7,
-   "delta": 3
+   "delta": 2
+  },
+  {
+   "code": "LK",
+   "name": "Sri Lanka",
+   "score": 2,
+   "band": "Quiet",
+   "threat": 0,
+   "compliance": 0,
+   "industry": 0,
+   "customer": 2,
+   "total": 2,
+   "delta": -1
   }
  ],
  "top": [
@@ -220,10 +220,10 @@
    "section": "APAC Watch"
   },
   {
-   "title": "SEBI chief flags AI, cyber risks, unveils 10-year market roadmap",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjNCQVZaMjVWbWlqME1obktKeHQyY1RiY0ZZa1NzOVBiTzhUSzhQcDEyMmpMaDNFMFpITkJ6OWQ0VEdDcTEzM0lzSEdoUjA2c0hSQlphTU81MHRrQUNFZ2tfN2QxRG1oZmI2eUp5MWM1ZjJJWjdDSjdkd0ZwVWcxTWZKNUg3bmRIdmJtQnZldVhPOVFKODdHTVowUXNNRDZtRktzejdHemR0MC02LXBuLUdR?oc=5",
-   "source": "Awaz The Voice",
-   "published": "2026-12-04T10:56:20+00:00",
+   "title": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGptVlVsU2wwazJydF9Zb3FEdGdLb1ktTjZZc1Bib1JqZVNFUzV1YjBzaWc4eG1iR1k3SUxYNkMwTmRIeF9jVFA3YlktbFNMZXNGY1lka1R6ckJHcER2dUwtSDc2SVJSLXlwNDI4LXAtZUZ3NmVnWjlYV2E5Vy1TNFhGdDJISG8yRm42SHZFZUxpYkw5YmFsVUJQSFpWa1NsZFRxQmNaczAzci1FdEJ6QnFGaVdpaW16VEdJalhUU05zREptbmxSSzJwUDBMR1JrZ2Jlc2N1X0pnR3BOZHlNaTVxNU45b1c0ZmZxZVoybmc5YU51MXhHZGhoZkxVR3QwTUtPNFk1UzFMQdIBjwJBVV95cUxNTDV1c1BrbGlocEhJQS1UenExUFczRjBJQWt6VkFyeEo0OFk1UHVRbW82RnZFbVJ0bEJhTXRxVVFzdmw1R0NqbzhfUlFWUGJMWkw2eHp5YU1KU3ZQU29tWDhQYnFHX0lYeXBUcHNSWjBQdGxINU8yVy14MUszeWM2alJpVWt3bDRRbk8yWnI4cXRVVVhCa0MxSy02SVlZV2xjeFgyS0EtU3BIaVZnWHhoLVVFRmkzZ2pjc0pQSXR2emN3Q3dDVEdrYllxMzA0VjZWQXdFWnhkOUI1T0RWU0ZieWZwbVp2ZXNoY2tlSEhNSk91d0lqbEZlWFItSW90S1M3eTdCZHd0NGQ0dUxXSW53?oc=5",
+   "source": "ETLegalWorld",
+   "published": "2026-12-04T15:24:19+00:00",
    "summary": "",
    "tags": [
     "Finance",
@@ -237,14 +237,14 @@
    "section": "Financial Sector"
   },
   {
-   "title": "RBI Rules 2027 – Bank Inform In 24 Hours If Account Frozen For Money Mule",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVBSemZSOU9aNHlJNF8wMU5iY1dicHhTV2hsZUdzbEdrVC1YX0lKLWNYcUVhWjBuUFpmWVczcnVHXzZzZUltRndRWVc4QmN1Ym55SGlYd0xXaEgzdjFtRWF3NkdyUXpXXy11NDA0QlJ5OUVlbnZxWG44Nk1lMTNGRXhrQ204b3k5M1JIcUw1RmZPRzJRY2FoM1hlLWdpUmc?oc=5",
-   "source": "Times Bull",
-   "published": "2026-12-04T00:10:42+00:00",
+   "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
+   "source": "Rediff MoneyWiz",
+   "published": "2026-12-04T12:26:46+00:00",
    "summary": "",
    "tags": [
     "Finance",
-    "Scams & fraud"
+    "AI"
    ],
    "closes": null,
    "countries": [
@@ -269,10 +269,10 @@
    "section": "Telecom"
   },
   {
-   "title": "StarHub to Sell Remaining 38.9% Stake in Cybersecurity Outfit",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNako3dnEzTDcwZFFwUm5IYmlhenR4ZUJLanJDdnV4RUcyVTRiQ0RNREY1T05FaGJIVlB0XzVYdy1yQi0zRktaM3dhM05ZamNUY0lBVnVZb2NyLVNuMEYxbHVKRlc2ekllX3RXRlpWRUJOZmZ5eWF6ZDc0MDJCaUdndE9n?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-12-04T10:07:50+00:00",
+   "title": "StarHub to sell remaining stake in security player Ensign",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3hWVmF1SFA0NWJpajJZVUVySUt6dVJhempoTW00djRyY3czcXhCRWZHT2dDT2FDY255cVpYVzlNRFA0MlF2SUR5OTlGNEpvRWpVekxFRDNjY2w0RGw2VFJCcVdWUzhUTXE5ZWRzNHpYa2xMZGV0dHRqSTVyVkFjazFFbDhUT2RwUzZkNXdVNWVSaWlyLTNqSHFpeTYyM3ZzV052OFNR?oc=5",
+   "source": "Mobile World Live",
+   "published": "2026-12-04T12:43:38+00:00",
    "summary": "",
    "tags": [
     "StarHub"
@@ -1064,10 +1064,25 @@
      "name": "Financial Sector",
      "stories": [
       {
-       "title": "SEBI chief flags AI, cyber risks, unveils 10-year market roadmap",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjNCQVZaMjVWbWlqME1obktKeHQyY1RiY0ZZa1NzOVBiTzhUSzhQcDEyMmpMaDNFMFpITkJ6OWQ0VEdDcTEzM0lzSEdoUjA2c0hSQlphTU81MHRrQUNFZ2tfN2QxRG1oZmI2eUp5MWM1ZjJJWjdDSjdkd0ZwVWcxTWZKNUg3bmRIdmJtQnZldVhPOVFKODdHTVowUXNNRDZtRktzejdHemR0MC02LXBuLUdR?oc=5",
-       "source": "Awaz The Voice",
-       "published": "2026-12-04T10:56:20+00:00",
+       "title": "SEBI's Tuhin Kanta Pandey flags AI, cyber risks; outlines 10-year roadmap to future-proof India's capital ma..",
+       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGptVlVsU2wwazJydF9Zb3FEdGdLb1ktTjZZc1Bib1JqZVNFUzV1YjBzaWc4eG1iR1k3SUxYNkMwTmRIeF9jVFA3YlktbFNMZXNGY1lka1R6ckJHcER2dUwtSDc2SVJSLXlwNDI4LXAtZUZ3NmVnWjlYV2E5Vy1TNFhGdDJISG8yRm42SHZFZUxpYkw5YmFsVUJQSFpWa1NsZFRxQmNaczAzci1FdEJ6QnFGaVdpaW16VEdJalhUU05zREptbmxSSzJwUDBMR1JrZ2Jlc2N1X0pnR3BOZHlNaTVxNU45b1c0ZmZxZVoybmc5YU51MXhHZGhoZkxVR3QwTUtPNFk1UzFMQdIBjwJBVV95cUxNTDV1c1BrbGlocEhJQS1UenExUFczRjBJQWt6VkFyeEo0OFk1UHVRbW82RnZFbVJ0bEJhTXRxVVFzdmw1R0NqbzhfUlFWUGJMWkw2eHp5YU1KU3ZQU29tWDhQYnFHX0lYeXBUcHNSWjBQdGxINU8yVy14MUszeWM2alJpVWt3bDRRbk8yWnI4cXRVVVhCa0MxSy02SVlZV2xjeFgyS0EtU3BIaVZnWHhoLVVFRmkzZ2pjc0pQSXR2emN3Q3dDVEdrYllxMzA0VjZWQXdFWnhkOUI1T0RWU0ZieWZwbVp2ZXNoY2tlSEhNSk91d0lqbEZlWFItSW90S1M3eTdCZHd0NGQ0dUxXSW53?oc=5",
+       "source": "ETLegalWorld",
+       "published": "2026-12-04T15:24:19+00:00",
+       "summary": "",
+       "tags": [
+        "Finance",
+        "AI"
+       ],
+       "closes": null,
+       "countries": [
+        "IN"
+       ]
+      },
+      {
+       "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
+       "source": "Rediff MoneyWiz",
+       "published": "2026-12-04T12:26:46+00:00",
        "summary": "",
        "tags": [
         "Finance",
@@ -1280,6 +1295,18 @@
      "name": "Singapore",
      "stories": [
       {
+       "title": "The Borders of Asia’s Digital Infrastructure: Can Singapore Regulate What It Does Not Own?",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTJKZU00cnJLakpVQ25tWHFFQVdJUzFNN08wRFJsWTEwVXJ3TDRCUU5RWk1Xeldic21VQnRvcllOWlpSN2NjdEgxZ2V6RHNTZWRwNTliWjhjSG5ubWdTZU9adWUxd09pZTBmb0hleUYwM29lX1ZLaGpmeHNiYU5aWlN3YmdiRWljeWdISk1UM0pzMG9RcFJKeXdKRHNJSFh2LS1kQkJqbXZ6bHM1emRUZnpUcU9sZnZqeDhUTg?oc=5",
+       "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+       "published": "2026-12-04T15:09:07+00:00",
+       "summary": "",
+       "tags": [],
+       "closes": null,
+       "countries": [
+        "SG"
+       ]
+      },
+      {
        "title": "Zero1 says customer NRIC and personal data affected in security incident; PDPC opens investigation",
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYjg0eENjMHZhOHF4bGg3aWtHbkNCaEdjOVR2RzNkRjRtUzM4aUZnWkM1VHUxZFJDd0thYVdrdGVHbGxLdEpmRXpJZ19JM0QyQm5QYzNteXV3ZEhHcTJKaHlpVWxYV0U1eXhaRDRSWldjUllYaDduUEVnQkhzVk51NWN6TmYxbUhvc1ZYaGdKYWFHSXlWV1FRdGZfc1JaMmNNTkJqYi1LT2dsalZaR2hJbDRlQ0d0NUV0S0czdHBpUjJ6aElSUXgyLThodkVROG5neVpkMWthVE82QQ?oc=5",
        "source": "The Online Citizen",
@@ -1385,28 +1412,13 @@
      "name": "Philippines",
      "stories": [
       {
-       "title": "CICC, Scam Watch PH team up vs 12 holiday online scams By Raymond Carl Dela Cruz MANILA – The Cybercrime Investigation and Coordinating Center (CICC) and Scam Watch Pilipinas have partnered to intensify public awareness against the \"12 Scams",
+       "title": "CICC, Scam Watch PH team up vs 12 holiday online scams By Raymond Carl Dela Cruz MANILA – The Cybercrime Investigation and Coordinating Center (CICC) and Scam Watch Pilipinas have partnered to intensify public awareness against the \"12 Scams of Christmas,\" as holiday-related online fraud continues to rise. In a press conference at the CICC office in Quezon City on Friday, CICC Undersecretary Renato Paraiso said consumer products and services fraud accounted for the biggest share of holiday-related complaints, with 130 cases or 58.30 percent of the 223 complaints recorded from 2024 to October 2026. \"Walang holiday ang mga cybercriminal. Sa halip, sinasamantala nila ang pagiging abala at excitement ng publiko tuwing kapaskuhan upang makapanloko (Cybercriminals do not take a holiday. Instead, they take advantage of the public's frenetic lives and excitement during Christmas to scam them),\" Paraiso said. During the event, Scam Watch Pilipinas lead convenor Jocel De Guzman presented th",
        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWMzVkxrZVJ6dUo0bElfWWZlZmpaQTNKellOUE9NWEhuRERyZldFU1BzQmtIVS1NejMtUzFWRTB3X1pvQmVmS0s1d0Z1T2dGRHdBV0lCWElEWjFMWjg0b2tkd3FkT0g1N0VPMHlwUi0tSmdxeEp2UkJ6T0xpUXdlUDNpOWtnU0ZTczlzNU9QUDJheXgyM05NQTlJc3o1SW43VXBiYUtLT1RRNU9wb1A0cDFjLVJNb1VRNmp2cy1GWXYtTmZLSDEySTdneE56UDE5TWRJ?oc=5",
        "source": "Facebook",
        "published": "2026-12-04T07:35:03+00:00",
        "summary": "",
        "tags": [
         "Scams & fraud",
-        "Enforcement"
-       ],
-       "closes": null,
-       "countries": [
-        "PH"
-       ]
-      },
-      {
-       "title": "WATCH: Cybercrime Investigation and Coordinating Center (CICC) Undersecretary Aboy Paraiso, in a press briefing on Friday (Dec. 4, 2026), reports that the Cybercrime Complaint Center received 152 complaints involving artificial intelligence (AI) in the past",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1Rvdi12WEdsemhIVXJEU2lRaGpZTjBNS1dpRkVOcm9COHlpQ3BOUi1SbTRrQlF0cnRHNVVNR0VQZHR6eW1yU3g5Q2x6aHVqSUVIWUd4VXl4czE0bjlBSzNiSnJvOVM4aG96dFVIWGFEWlVKNldIa0JVcFNBZUl4VnZjbkNfdjd2MWY4N19aSlNnaHlvWGR2eEg5eXctb1VvOUpMSGUxTDFZU1NpaENlSGxwSWNoYzdvdkhuVUs2Qm1ONUw2Ui1tLUJnVE94bTlkalhB?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-04T04:48:59+00:00",
-       "summary": "",
-       "tags": [
-        "AI",
         "Enforcement"
        ],
        "closes": null,
@@ -1436,18 +1448,6 @@
         "Data protection",
         "Enforcement"
        ],
-       "closes": null,
-       "countries": [
-        "PH"
-       ]
-      },
-      {
-       "title": "NPC orders 11 agencies, including DICT and PSA, to explain incomplete breach reports",
-       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsM3NZVWxTa1JCQk84U3ZqUExxOUpFZS1ERkxDMWx6NUY4Ty1TRzVqcm1sWnBNa0pMYUR3cDViWjR5bGZGczNvWDdpSlFQR3JWaHgtOVVTdHd0SDc5MFkxMXozXzRka3I3bUtCME5PaWUyVXNoT3pEWHRCMA?oc=5",
-       "source": "astig.ph",
-       "published": "2026-12-03T10:34:56+00:00",
-       "summary": "",
-       "tags": [],
        "closes": null,
        "countries": [
         "PH"
@@ -1488,6 +1488,20 @@
        ]
       },
       {
+       "title": "Australia’s privacy watchdog issues first infringement notices under new powers",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSkQxT1l3VlhyYV9BWkg2aEgxLTJzdnpHalQ5amhra0l6NmhLeDhFMHZNVnhfS2swb0hMNFBZM25fc0RqWThidlF6VThkNVNycW0tU0xSOTUtejJMTmJIU1VMczhiMFVsbFZ0MWdINWw5WDQ3MVJGQVBEa2dOalJQWjVvR2QzeDBCV0ZfQVBLR3FiWUxqckR2engyOUhGdmtwNTJjZXRiY25ucUdYTXViVFBsekJNOTA?oc=5",
+       "source": "Cyber Daily",
+       "published": "2026-12-03T00:13:31+00:00",
+       "summary": "",
+       "tags": [
+        "Data protection"
+       ],
+       "closes": null,
+       "countries": [
+        "AU"
+       ]
+      },
+      {
        "title": "The Digital Duty Of Care: Australia’s Comprehensive Overhaul Of Online Safety Laws",
        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnQydy1pVXE2dG5CRUJic25mRzNBWGR4RzlpT1ZudU0tZTNqNU1WSWRaVVNXZXhZN19nQXQ5bHNNQ2UwLU5wMGJiNDZKand5UUd4SnFROEF3MXhmbm1pN1daNnVaU09ybjdaN0pnVF84bFlkZWpURVloeHhnN28wSjgxUEFTdw?oc=5",
        "source": "JD Supra",
@@ -1504,6 +1518,20 @@
     {
      "name": "India",
      "stories": [
+      {
+       "title": "Cross-Border Data Transfers & Cloud Computing Under India's DPDP Act (Video)",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS25EeTU4YkVzaVU0eWZuS0lLX3VrbzlLdWtkZWZHUzFGY2NTUHB4LXlnVmxpR3FtWTgyTmFZSXZoTUNXekxIUkx0YkNqdHEyeGtid0kyaHR0eE1ZMzAyMV8tUkwtUDltSVdpbk5vVkhKU1BTamJLMmxLU2NHTFlMNEJGblh1RlRnWHQwektkOHhQLTFfdlV1cHRKaWlQRUp1ajFLb0lsdmowSVc4bjBtMkZZSUFRVnZYZmRYSlcyWjRaeF9SSGc?oc=5",
+       "source": "Legal 500",
+       "published": "2026-12-04T12:34:54+00:00",
+       "summary": "",
+       "tags": [
+        "Data protection"
+       ],
+       "closes": null,
+       "countries": [
+        "IN"
+       ]
+      },
       {
        "title": "India Inc cybersecurity budgets set to go up: PwC | Business Standard - newspaper",
        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSURJZ2NtQU90MHJFbTkwbkU0QWVoVGUtdVU5dm5hR1BPNjlOQ0tuX3RnV3NQNHhqdGFxMThQdU82WWZVbzMwWC0tLWJHUWxNMVdCVzdZWEVBVjVPczFzMTNqT205NmI3RUVfX2xJa3hUMnEwTWprMng3Y3VPa0hwOVltLW13cUJDNjVfQTU0c0s2VjRTZjJtU05CWFJ5RW8yZzBEMWNRNGRvOFQ1REI5S3gzdEpCdw?oc=5",
@@ -1532,7 +1560,7 @@
       },
       {
        "title": "DPDP Act compliance Most Indian firms yet to fully adopt data minimisation says PwC",
-       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaUZZbWlNZEU1RElqb09OLU9uVmpCQUhYUjY0RVJHeGZMek85MnhPMTNOd2FsenFsU3NmVkdzSnkzZnQ2NHdia0JLYjVpeGFoM1h5RVpDSjQ4MGl4TFNnUjhzTnhFbExaOFhDYnRvamhBZlBOYUl4anNackE5emt0M1NjV2tIOUZmUE81WHhTa3JTYzE0MHV3US10OGVrRjgzVGRxdFlMTDl3TVlBNXdKWWZEN0MzTXN5ajBtb1hyV1k4WFExYWduSmJjcFJtNnF4cU4takkwZTZXSGxHVUY5YmFn0gHiAUFVX3lxTE1pRlltaU1kRTVESWpvT04tT25WakJBSFhSNjRFUkd4Zkx6TzkyeE8xM053YWx6cWxTc2ZWR3NKeTNmdDY0d2JrQktiNWl4YWgzWHlFWkNKNDgwaXhMU2dSOHNOeEVsTFo4WENidG9qaEFmUE5hSXhqc1pyQTl6a3QzU2NXa0g5RmZQTzVYeFNrclNjMTQwdXdRLXQ4ZWtGODNUZHF0WUxMOXdNWUE1d0pZZkQ3QzNNc3lqMG1vWHJXWThYUTFhZ25KYmNwUm02cXhxTi1qSTBlNldIbEdVRjliYWc?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM1pWa1FlWnlPQXQwUnVTbkVYZmd1VzJnbHZ1dHpuZjMtSnlBdjVoMGpmb1doekNVRWZiZU11MHc1S25RbEpjTmhTYWV0aXAtWUdpZjZCckl2dzRhSUoweEFEV3ZoV3hCTVlCdlN6eFpYeE9kdWFDekZGcEs1ZDFwd2tNZEZ1MktNZi1wbGVZMHQ2dU1lSlFtYkRvLWtIY0RRWjBsclg2c2Q3WVh0TVl3QWhoNVhGekY3Nkt6WUlrVWpMRVZoUW5JV2g0aG42SUtvTlA1N2FlMDhTbURG0gHiAUFVX3lxTE1pRlltaU1kRTVESWpvT04tT25WakJBSFhSNjRFUkd4Zkx6TzkyeE8xM053YWx6cWxTc2ZWR3NKeTNmdDY0d2JrQktiNWl4YWgzWHlFWkNKNDgwaXhMU2dSOHNOeEVsTFo4WENidG9qaEFmUE5hSXhqc1pyQTl6a3QzU2NXa0g5RmZQTzVYeFNrclNjMTQwdXdRLXQ4ZWtGODNUZHF0WUxMOXdNWUE1d0pZZkQ3QzNNc3lqMG1vWHJXWThYUTFhZ25KYmNwUm02cXhxTi1qSTBlNldIbEdVRjliYWc?oc=5",
        "source": "The Week",
        "published": "2026-12-01T12:28:00+00:00",
        "summary": "",
@@ -1605,18 +1633,6 @@
        "countries": []
       },
       {
-       "title": "Philippine News Agency. . CONSUMER PROTECTION. Yves Gonzalez, Tiktok Head of Public Policy for the Philippines, on Thursday (Dec. 3, 2026) underscores the importance of the ASEAN Digital Economy Framework Agreement on micro, small, and mediu",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGdyeVpBclFGNk5OZHZnNnJjV3JlTm5rd0xlRXAtZzJzUG4tV1RENGZWdXVnLUFyUHdRRE92LUZQbDc0S1p4YmJNT0U2dEl3U1NIY3pWWHMtdEl1Mzdtc2FfWmpDazhxMFQxVUg4ZkxkOFUyQUhTREVyZXRvaHgtZV8wQ3ZuZW1Uckh5cllrRmhRQzl0Z2tkR2RoZ1ZIbjFkVGxCcVhCMGZXal9UNkIwczBicmZDVHgtajYwZ0xDNzNabWI0ekJ0Ml9TWGJKMmZpeWxTNXJR?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-03T05:42:53+00:00",
-       "summary": "",
-       "tags": [],
-       "closes": null,
-       "countries": [
-        "PH"
-       ]
-      },
-      {
        "title": "ASEAN banks strengthen cooperation on AI governance",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUdrcXBPdmsxbFBVNU5VZU5SSTNVT09Hd1d4RlBPNlRGb0p4ZEZ1dWhHZk9NSDZEcXp2UXR2YllRRElOQ29xdkVXVzU3dFdaV3U2LWlPR21UNy1HQzRmVTJFMWQtM0hhVlhQNnlucDUzNHNFNDd6UGM1S1VHd0lSeXNfdlpzMjJyY19zckVxMU02UmhmdjZ1ZEQ3cWc5T2I4SkZWVnQ4RzFRWV9pSU5DU2NXT2xUZGQ2T3fSAcABQVVfeXFMT0tfUk9xemoxd1FZT0RITmhKbXlMN19idUxiUkFQMHRSYXRoSi1GanlpWVZaLUszNEctRWtXd1lIWEtKRFF4UEIzcFR0ZlA5b2xWYkhibkdrdEFEWlp5RFZpaHBHUkMyQjJtRTRLUUF5OUh2eDlXVlpoY3BlUUlFeXJZSi1CMDJCMmpqN3pFVENZY3hYcHZuYk9vcnBNc1dNMl92Rk9KQ2c1VWNmRmxwWHVucnFabFRPendTbHEteTFh?oc=5",
        "source": "Philstar.com",
@@ -1631,9 +1647,9 @@
       },
       {
        "title": "Asean banks push common AI rules",
-       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DR1ZvdzR4bHIwWTdnQTNFMXZQMHc2U25hRnNEd19CSUhyeWIxaTRJUGRfQ2hpRmQzVHhyS1pJc0xkNVRRRHk4Tm9WdHZWaEoxRnh4Tm9MNkl2c1d1U0ZHS3RLMUFtQS1qNUc4NUI1ako5bXlXQnEtamhmWGZ4d2vSAX9BVV95cUxPQ0dWb3c0eGxyMFk3Z0EzRTF2UDB3NlNuYUZzRHdfQklIcnliMWk0SVBkX0NoaUZkM1R4cktaSXNMZDVUUUR5OE5vVnR2VmhKMUZ4eE5vTDZJdnNXdVNGR0t0SzFBbUEtajVHODVCNWpKOW15V0JxLWpoZlhmeHdr?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52UHc4R0VPZk1WSEFwMDJwTnBiWjZIVVl3cUI2WFBWdW9qSU9wY24yZmtrc0p4ZUZtWXN2RGRic09NY1l0bkVkN3lJR2dWOG1UWmV4RWc1TjRvNC1DQ1U1dHpQQk1udENSdG1GT3pJbm9sZ9IBf0FVX3lxTE9DR1ZvdzR4bHIwWTdnQTNFMXZQMHc2U25hRnNEd19CSUhyeWIxaTRJUGRfQ2hpRmQzVHhyS1pJc0xkNVRRRHk4Tm9WdHZWaEoxRnh4Tm9MNkl2c1d1U0ZHS3RLMUFtQS1qNUc4NUI1ako5bXlXQnEtamhmWGZ4d2s?oc=5",
        "source": "SunStar Publishing Inc.",
-       "published": "2026-12-02T10:55:06+00:00",
+       "published": "2026-12-02T10:52:27+00:00",
        "summary": "",
        "tags": [
         "Finance",
@@ -1665,7 +1681,7 @@
        "countries": []
       },
       {
-       "title": "Philippine News Agency. . ICYMI. ASEAN member states formalize the signing of the #ASEAN Digital Economy Framework Agreement (DEFA) during a ceremony on Nov. 14, 2026 in Manila as part of the 49th ASEAN Summit and Related Summits. The agree",
+       "title": "Philippine News Agency. . ICYMI. ASEAN member states formalize the signing of the #ASEAN Digital Economy Framework Agreement (DEFA) during a ceremony on Nov. 14, 2026 in Manila as part of the 49th ASEAN Summit and Related Summits. The agreement marks a step toward strengthening regional cooperation in the digital economy and advancing a more connected and integrated digital landscape across Southeast Asia. | 📸: Presidential Communications Office",
        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55bEFNaFI1UXVoRHNDT1dhWDRaSVRjNmJ6U21mMk5zVVFqRjVXYjBDVGFZNGtpRnpmeTVZUmdzUFBSY1dQRVZEQXpFdmdkODF6dGlSNzJRZFNTWDhjc1Y2cy02Y2pVenVGYnJweEpvc2lya2xhdzB6SUtqX09hQQ?oc=5",
        "source": "Facebook",
        "published": "2026-11-30T11:58:00+00:00",
@@ -1730,64 +1746,11 @@
     },
     {
      "name": "Financial Services",
-     "stories": [
-      {
-       "title": "Singapore central bank steps up cyber vigilance after firm breaches￼",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa08zY0U5S1FjXzhTZ252ZWk0OGVGNTRiTEctWTY3Tm9vX0dnd0tQa2ZWNTRfc3liMXNoZHhrd3N3RzlsSG1XRFVXc2VWaHNRYTd4dUhNemFKWko4NTd4QXZCcFFYM05iLUx4ZnRFNllIeTd1eVpRMkxTQzJfV1YyejhEZkplaXFscmlzY0tDTnNsRnFPRU1LVFFabjl4S1hOeEIxSzZrbw?oc=5",
-       "source": "Dimsum Daily",
-       "published": "2026-12-04T06:51:21+00:00",
-       "summary": "",
-       "tags": [
-        "Financial Services"
-       ],
-       "countries": [
-        "SG"
-       ]
-      },
-      {
-       "title": "Hong Kong cyber breach wave triggers insurer obligations",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY1RtRnNMdmRxSlJsNDVORHJCN1dOaUpEdDNlY05DS1BKV1hvbEd5WDdvVEVhQ09OQWpjMG9HRWZBZ3U3aWpURld0OHRsV1BQVnM0TkhNaGsxeEUxcDBzVm9FU1Jab1FxM3B6X0FYUFdoQzBrSzlMZkctbmpiYmNUSmEwZjlJdjR1endLTV9TLXY5aU5sZ0dneWFpZW5RVE9nUm5TSmpPUTJMY051YnZBQ1M1T1dtaTRVQmphLXRn?oc=5",
-       "source": "Insurance Business",
-       "published": "2026-12-02T14:33:36+00:00",
-       "summary": "",
-       "tags": [
-        "Financial Services"
-       ],
-       "countries": [
-        "HK"
-       ]
-      }
-     ]
+     "stories": []
     },
     {
      "name": "Government & Public Sector",
      "stories": [
-      {
-       "title": "Hacker claims leak of passport scans, IDs from Thai ministry",
-       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdWJkOW9ZeXp4TzRHSHlzN0lLY0V4TjhRWkg0QjdjUWF6T2tBOVg1cjNlU2JMVW9GZTBNTHZnTHl3Vk5YeHVlV3UwQTlOb3Y3QzVGYWczTWNmUzNtMmhVSnlmLThhUk1leE5aUVJIRmRQazAxUlYxZl9jLVVUeHAzNjN3?oc=5",
-       "source": "Thaiger",
-       "published": "2026-12-04T07:10:29+00:00",
-       "summary": "",
-       "tags": [
-        "Government & Public Sector"
-       ],
-       "countries": [
-        "TH"
-       ]
-      },
-      {
-       "title": "Australia’s Monash IVF says cyberattack exposed sensitive patient information",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUwyVGhfWXUwa2I1cGVMWWxtN0F3aVlKLW52eDVhQVZNM19aaHRDRDBIZGNiYUdOM3g1THpsdTVxZEtEX0hTVXg0V1pRMlNiSG1TbFdwaXFtd3doWFBBVmp4VGo4ZThSSXNvZnhwUm1wRk9fc1JOWi1ERlRWMm42aVlKMWR3SERjRGVKdXdVdDNPV0NMRzVZeE9SNko0Y19VTlZEVVROZVJxRmlMbURyZzhBV0M4TTAtWVBuamRMMA?oc=5",
-       "source": "The Straits Times",
-       "published": "2026-12-04T00:45:00+00:00",
-       "summary": "",
-       "tags": [
-        "Government & Public Sector"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
       {
        "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjZEYktrMGpfSS1MSFNxU01MYXdjYzBzdG9wYjNERmlzUHhhYjRCbjllZGU5MW1NZ25PakhXV05NM2UzbnlFaVgzVjdyUkR1UndLM01UdUNhSU9RbjNUcUJyMmRDZEdxREd5bGxST1VkY3Y5cmZmelBWS1V5YlB1U1UzUUo2VldXLXV4TzBaX3M?oc=5",
@@ -1820,10 +1783,62 @@
      "name": "Energy & Critical Infrastructure",
      "stories": [
       {
+       "title": "Security Extends to the Economy and Cyberspace Japan and Southeast Asia Work to “Co-Create” Resilient Societies",
+       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93cFlWMzJfUW1yU3hEVzlfNldOR3ZuRGFsUjJNbFVTYmJSSnlGckhhQlZqRHNTRUJmdG9SNG9RSnR5WHR4ci1ELVlQbVhLSWlaRTNMSmRGQlRFU3FZWjNB?oc=5",
+       "source": "Nation Thailand",
+       "published": "2026-12-04T16:46:00+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "JP"
+       ]
+      },
+      {
+       "title": "Woolworths Says 14 Million Australian Customers’ Data Exposed in Cyber Breach",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNzI4dTM0MmxCUWE2R0xFeUJKc3c2MUI5d25POXFUWUZhRTV5SWNMQTNmVFE4WlViYzVRdFVUUFdRc1ExZDcyYmp0UDN4WUpRVG1zb254MnlUV01MdGVtMUNJRWNocjVISmc4SFVHZ19CTFlVZzJWRnNvUUMtZw?oc=5",
+       "source": "Insurance Journal",
+       "published": "2026-12-04T14:01:58+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Cyberattack exposes data of 14 million Woolworths customers in Australia",
+       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMd0VmRzJhdExUaWFSdTlHUnBxTklyekhyS0ZqSTdaZ2l5NWFRSUxHckMzV0hXc2Q4Vm9zaC1qdGxSWEVSR0dFcnRzS2c?oc=5",
+       "source": "سانا",
+       "published": "2026-12-04T12:24:13+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
        "title": "Woolworths cyberattack exposes database of 14 mn Australian customers",
        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3owc2JCRVZXaTR2LUx5eVdHRlk2YnlzOFU5WHNJTXBZZkFuQ19YOVBiWjAxbzF1dmZZTmJkcHRrV2pXc1JnVlRtWEcyV1VJZm1GQm0wV0Q5cW93S1JyRVVEdmtIZWptcjNKcEdSV2ptbUdtQ2M1Z0FMSS10WVVJbFFoeUF3XzFUMXR5bXJWS3pKbHFvLXRLM1FlOWc?oc=5",
        "source": "Beinsure",
-       "published": "2026-12-04T11:15:00+00:00",
+       "published": "2026-12-04T11:18:22+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted",
+       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbW1FbWZxcEgzakhUeHJvd3JhaFRUbDdFTXBGbDJKY0xCR0pfemZ3Ri1XeW12TkQwWnpYZTlaWjJZNFhiaS14REdvUW1wc3loQzQ4VEJwTS1KOXRaOGdzb0l4SUJmQUNReDlVUlZraVNhbTZxNVZCRFpoTEJwVlVCdXdPY3h3LTZ4T1JFLXplWkE1Rjg4amd5OGgzUmpLdnBVLUlzUUFxdFF5bVBPamZ6NlFHZUdfSWJpcWsyUEdKcjJSZ3V2RHQzSUlBcUYtZnY2RFIxWkZuZThWT3RSOURoMXoyWmJ5TVU1eWtNQWpDem1xMmNXcGVhRnB30gH6AUFVX3lxTFBtbUVtZnFwSDNqSFR4cm93cmFoVFRsN0VNcEZsMkpjTEJHSl96ZndGLVd5bXZORDBaelhlOVpaMlk0WGJpLXhER29RbXBzeWhDNDhUQnBNLUo5dFo4Z3NvSXhJQmZBQ1F4OVVSVmtpU2FtNnE1VkJEWmhMQnBWVUJ1d09jeHctNnhPUkUtemVaQTVGODhqZ3k4aDNSakt2cFUtSXNRQXF0UXltUE9qZno2UUdlR19JYmlxazJQR0pyMlJndXZEdDNJSUFxRi1mdjZEUjFaRm5lOFZPdFI5RGgxejJaYnlNVTV5a01BakN6bXEyY1dwZWFGcHc?oc=5",
+       "source": "Livemint",
+       "published": "2026-12-04T11:11:05+00:00",
        "summary": "",
        "tags": [
         "Energy & Critical Infrastructure"
@@ -1870,58 +1885,6 @@
        "countries": [
         "AU"
        ]
-      },
-      {
-       "title": "ASEAN Cybersecurity Training Week At MCMC And BlackBerry CCoE Upskills Over 40 Government Officials",
-       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVi1VZTNIeElqVW5qRTRXSVJkUG1yWlk1RW41WnpkYTdwMkRUWGsxbzhCdmpNbUk5UDhDaXFrTlp0SnUwRUdCcjVkcmxKVHZYTnpwUWpkdk0yeTdiRVRNSzJIOHRqN3RmUVVSZU9Ydk5oNmFHeEE?oc=5",
-       "source": "Pokde.Net",
-       "published": "2026-12-03T10:54:22+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "MY"
-       ]
-      },
-      {
-       "title": "MNRE Proposes 14 Cybersecurity Principles to Protect India's Green Hydrogen Electrolyzers",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONndDNUNmb21YLWJxWEhUZTMzRmt0TWcxak5Hbm9SaS1fMzRQM1c3bEp3RkwwU2lsZjNvd3R4ekh1czkxdExqOVRkckNTX0h1d0xCNmFmNXJNY1cybV9qSGVJaURZMV9GY3VodllpUDlBejJZOGpkQlR2blVCUlZFRkd2UEhmYzR5UDlkVEhTeVdDZW1QUEdqbThFelJaMlhUWlFqRVNVUnpQZzFNd3NKSTVIU1dHMGhfS2RwbjlNbmpPb28?oc=5",
-       "source": "SolarQuarter",
-       "published": "2026-12-03T06:29:02+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "IN"
-       ]
-      },
-      {
-       "title": "India hosts 8th BRICS Youth Energy Summit, focuses on energy security, access and innovation",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTdYbDMxNy1laEJZdWdYNTQxMGJJTFZVQURpRF9RNU0weHBOdlhNczlTODZLSTVNSGZlenh3dWZ5QUoxTlo0WlVpTXZpWXBQVXJ6dEhSd3FLa0RGYVlTRDZMMEhlaTZzMk9PRzRYUy1GZ2tRdzZPbDcxeWlSSHhWVklfcUN4NnBfbGJ4Q0w0QVdOVXJScS1HZU1mR3EtSG9oRzF3WUdDZlhoN3RPRmd1aFlsaG9rNVU?oc=5",
-       "source": "DD News",
-       "published": "2026-12-03T06:07:41+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "IN"
-       ]
-      },
-      {
-       "title": "A year after Coupang data leak: Korea’s hacking crisis worsens as AI lowers barriers",
-       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CMDl1QjVpY21NaWljeEluZXZOMVB3XzNsdHFyYTFTTXVwaG05M2xvbUtoT2RneG80cWtFaGxXODNDVEdJWW9CcDJjMzd5V1A1X1gxX0dGdkZ2d19vTEVKSFpFTm1CSy14VHRCRFc3Rm1OT29MTmxNdlRR?oc=5",
-       "source": "KED Global",
-       "published": "2026-12-02T07:28:00+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "KR"
-       ]
       }
      ]
     },
@@ -1929,10 +1892,10 @@
      "name": "Cloud & AI",
      "stories": [
       {
-       "title": "Starlink says it has met India's security rules and awaits spectrum",
-       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmxjZTNUNTU0MUdHdWIxUHc1a3Z4enVReXNQMENYUjJRYTRkMkhYSmNpYk9meFJsU21WdnEtc0NuRUdUR2t2d2pLWGxCVU5NR3RncTBJU3M2V1hJMC1xVWZVenQzdlY2UmdEOUpnOExhVXY4NFd6YU9LeXlGVWd1eU11UXNsTDE3aS16UmRRZjg?oc=5",
-       "source": "MLQ.ai",
-       "published": "2026-12-04T11:15:00+00:00",
+       "title": "India strengthens its capital market through AI and cyber security, says SEBI Chairman",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnpwTjBMczA2M192ckJyWS1kQ1ZOZWNQUXZ2dS1vMUNfeDlITElkUGxhX2M3Vm0wVWpQQXFWeGUzUmVqZE9nZWFqLUJQaWluc1F0TENlU3lpZnZDWkVOUFdlSkR1bzJXOThKMmM0bnhJME5KRE5oU0xYNW9OOUJwaERDekR1Z2UzbGFBR29rYnN0Rzhha1FpWldUVGt3WWhCZmRxQS0tZlhhd2xHd003UA?oc=5",
+       "source": "News On AIR",
+       "published": "2026-12-04T13:01:49+00:00",
        "summary": "",
        "tags": [
         "Cloud & AI"
@@ -1942,17 +1905,29 @@
        ]
       },
       {
-       "title": "Japan's Minister Kimi Onoda calls economic security \"key to growth\", pitches deeper cooperation with India in AI, critical minerals",
-       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTDRkZHBIOE45Z1NyM0NzRnFNWTdMbWJjX3dtMzJpWkQ4N1M0eHVaTldVR0R3b2lpRlFHMGhtbFNMTmY4djVLYnRCc1dQcEY0X0x4UW9OQmdZREpLdjVTUC1kYmxGRUhhVEM2ei1NNXJCVm9vMzl4Tl9VRHlIOUZvcWI2b3NlR0x4OF9EeExFelBQVkRwTkNlLXZOR1JtZmVyZExYMkE5YkZWNlc4WE9ReDJIM21FSUNzMFktWWdWOVduZ1pkaUVfbGdfeHhKck5lVEcyZXdGZlNzMjBKLUZMZ3FoUTZUczd2aXpreG9nck9RMmFrV2dYeFM3ckdHaWVQRjZNVklHOHVpdFk?oc=5",
-       "source": "ANI News",
-       "published": "2026-12-04T06:12:00+00:00",
+       "title": "Japan's Minister Kimi Onoda calls economic security",
+       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcThaTXdMbEJnVF9OMHlmd0E5SVN1cHBORUdxbV9EU0pyYmFiUzI5Szc1cnJjM3k1SnhHLWpoNXZCTk0tbWI2ZWY3YTdSLU5oV19NVUZidGpDOC1mbVJvUVhBWXpkbVlSb2t3YzEzZUw3ZEtzeFRsN3pBcWpxa0tVcDlHQzc2VUU3bWJFTzRkaWcybzdBMV9sbWZ4TkNmam5kYkNrU1pCUVBWS3FyNUVlM1F6dWMtcjUwaUFETGNSYUwyNVlDRWJfRXFuT2pZSGNwblczU1p4Vk9xMFFIbEtOMFB0SlhtY1g1OFRYOEh0clhMRUloS3l2OEhMWQ?oc=5",
+       "source": "India's News.Net",
+       "published": "2026-12-04T12:06:00+00:00",
        "summary": "",
        "tags": [
         "Cloud & AI"
        ],
        "countries": [
-        "IN",
         "JP"
+       ]
+      },
+      {
+       "title": "Starlink says it has met India's security rules and awaits spectrum",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmxjZTNUNTU0MUdHdWIxUHc1a3Z4enVReXNQMENYUjJRYTRkMkhYSmNpYk9meFJsU21WdnEtc0NuRUdUR2t2d2pLWGxCVU5NR3RncTBJU3M2V1hJMC1xVWZVenQzdlY2UmdEOUpnOExhVXY4NFd6YU9LeXlGVWd1eU11UXNsTDE3aS16UmRRZjg?oc=5",
+       "source": "MLQ.ai",
+       "published": "2026-12-04T11:21:59+00:00",
+       "summary": "",
+       "tags": [
+        "Cloud & AI"
+       ],
+       "countries": [
+        "IN"
        ]
       },
       {
@@ -2008,19 +1983,6 @@
        ]
       },
       {
-       "title": "Qualcomm Powers India’s Intelligent Vision and Security Ecosystem",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWdlSlQyUkJJYUg4RHY5MEliRFUwcVRLdU9ZOTVFbHFKV2ZwLXlneFVQRnpkanRib1BmX0xFN0dOemdxZUhscVpQOU1OZXpNOUxyQXdRaVBpNmZVQTNHRjhtbFpwQ1BCYVh1amRiXy05VHQ4ZEc4WFk0VElsaGJnam1GSTh4V2NrcGRmeXphdw?oc=5",
-       "source": "TimesTech",
-       "published": "2026-12-03T07:06:24+00:00",
-       "summary": "",
-       "tags": [
-        "Cloud & AI"
-       ],
-       "countries": [
-        "IN"
-       ]
-      },
-      {
        "title": "India’s Digital Trust Revolution: Privacy, Sovereignty and AI Governance",
        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanVFUTlhVXVtU3Vtemh0dzBNSVRJMm5iWlhqT3laVEpXREMzbGlNWmEwWktwOGwtQ3Z1Skd0RTM4dFJlYkNlYjFVSVRJaWRSZmxWR2JpcHNDSDlzcG85WkxfM21mem8xSmkyOVR3bUo5dGNjTG50aDR4cHBnRVY3S3pEOG1PNEJDZDdPQW9uWjhhTGtGUjZ5RVpkUjM1ZjFRWWx5SllSZ3p4OVlRNXo4eGROekw?oc=5",
        "source": "varindia",
@@ -2043,10 +2005,36 @@
      "name": "Watchlist",
      "stories": [
       {
+       "title": "StarHub to sell remaining stake in security player Ensign",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3hWVmF1SFA0NWJpajJZVUVySUt6dVJhempoTW00djRyY3czcXhCRWZHT2dDT2FDY255cVpYVzlNRFA0MlF2SUR5OTlGNEpvRWpVekxFRDNjY2w0RGw2VFJCcVdWUzhUTXE5ZWRzNHpYa2xMZGV0dHRqSTVyVkFjazFFbDhUT2RwUzZkNXdVNWVSaWlyLTNqSHFpeTYyM3ZzV052OFNR?oc=5",
+       "source": "Mobile World Live",
+       "published": "2026-12-04T12:43:38+00:00",
+       "summary": "",
+       "tags": [
+        "StarHub"
+       ],
+       "countries": [
+        "SG"
+       ]
+      },
+      {
        "title": "StarHub to Sell Remaining 38.9% Stake in Cybersecurity Outfit",
        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNako3dnEzTDcwZFFwUm5IYmlhenR4ZUJLanJDdnV4RUcyVTRiQ0RNREY1T05FaGJIVlB0XzVYdy1yQi0zRktaM3dhM05ZamNUY0lBVnVZb2NyLVNuMEYxbHVKRlc2ekllX3RXRlpWRUJOZmZ5eWF6ZDc0MDJCaUdndE9n?oc=5",
        "source": "Yahoo Finance Singapore",
        "published": "2026-12-04T10:07:50+00:00",
+       "summary": "",
+       "tags": [
+        "StarHub"
+       ],
+       "countries": [
+        "SG"
+       ]
+      },
+      {
+       "title": "Ensign Is Cybersecurity Business Jointly Established by StarHub, Temasek",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeURGSm5fbnRGdk1zNXZPMzVzQnFGUmxmLWZ2bEs0UnlibFJpWkp5S0t6RUwwXzRwbjlBVEdhUmc4TVBpc2ZJa2xOOHJGRmxlaWEtdGhhRFNab3Q5WUpDMVdXV2d1NmJtWmtTS3Jrcm1SWHo3OG45Y3ljcG1oZk9kVnMtZl90dlRwQUw2Q2xOWURmMklPMWl1RE10am5vcC11dmNacWpnRWNuMjJNLV9lNVN2VS15Zw?oc=5",
+       "source": "Moomoo",
+       "published": "2026-12-04T05:34:52+00:00",
        "summary": "",
        "tags": [
         "StarHub"
@@ -2096,7 +2084,7 @@
       },
       {
        "title": "StarHub and ESET launch scam awareness training for Singapore SMEs",
-       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOU9PanltdTBVRUlwdTgxVWd6NDJHSE9LWkVaWEFBbnkzWUw1TEx0Qk1BMGg4Z085MXU5NUdSWjk2SDBncF84QlZQZzZEN0NLamZQTHQtWnBQeldGZUxzcWRhaUNjLXFfUVNNQ1FPN2tfYmtwNHhzNWdDVUpXYllfaTFSdHFEd2ZjT3FSNXU1LUd2SE5vNlU2VVBmNmJjc3FWcnJtOXh4bDYtdy1mY1paWWZZWFFwZDA4MU14V2JucDlPazg?oc=5",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUVl2djZnRERWRjhiemZpelc2RUlUNFNPd0lhUVV4RGFXUGlnRlg4TEstVVFueVdVUU5zRVo0ck9JUldtZUN2NzkxZ0NBZlhuYzJxdzRtVFdWVE5BUmlkNXpSUlV6aXRCdlhVWkhfbDl6RW9LaHJnZEpKNWpmYTVJM0xLSmJmV2tUWnRRNWt3VGROZkRDeW1SY0pMb04zTzZaQ0FOV29IZzNXTmF0anZnUGpTLU5EQmlFZFRiak5B?oc=5",
        "source": "The Edge Singapore",
        "published": "2026-12-03T09:14:53+00:00",
        "summary": "",
@@ -2147,6 +2135,19 @@
        ]
       },
       {
+       "title": "Kaspersky partners SLT-MOBITEL to protect mobile users from phone scams",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa2ZXZHNyb09EbjlpU2xFZmVUdFdUMTg5b29NS01zel9mRkdqdFRFSk9oejFQS1hfdVJRaXVFWkFwb3VkUERIV0MtbVZxQW9Na1BtRHpsZE95M3hhTzQwSU1iR0I1ZWYyYmxUMmtjY0luZXk4ckRrSzhORXRUdzhWQTRUYnZiemMxSFBnYUJDMXFMZ2JnS05IMHJGak9qMExWRFlQWnR6ZF9ZUlBBNEE?oc=5",
+       "source": "Hiru News",
+       "published": "2026-11-30T13:06:11+00:00",
+       "summary": "",
+       "tags": [
+        "SLT-Mobitel"
+       ],
+       "countries": [
+        "LK"
+       ]
+      },
+      {
        "title": "'He read out my NRIC number correctly': Woman nearly falls for StarHub impersonation scam",
        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lM2dfZTU1RE8zd2htdkgxbFhSazR4YzVDT05FZXd5SnNjNm9KTnpwdXR2aDVKQk9WdHZDaGwxZUhaRHhoWjB1eGFHQTc5SkFCQjRmTmxYWTAySVNCdjE4XzdoVXNnMmRsdVZxdzBTeVdnbm9rQmtSME1Waw?oc=5",
        "source": "AsiaOne.com",
@@ -2157,19 +2158,6 @@
        ],
        "countries": [
         "SG"
-       ]
-      },
-      {
-       "title": "Kaspersky partners SLT-MOBITEL to protect mobile users from phone scams",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0xub1BCSXN6Ulp5MGJ5MUlkZV9sbDlFUXV4UlB6SFRUaHBWUGNHNnlRN3JzdVlEejNrWERZOUdycWJ3UlF1Tkk1dW1uME5GSU5hN3NDZmRrb0lZQ3BhczZmMTVnbUdzVWVGMFd4S2FZNlRRVUtGYVdqakY3YnA4UkJGbmV5N2o4OFJXRV93bEoxaGZXLU9RSi0wQjdoWmdSTGpZWmlBTDVyVnotMFZBYVZkMU5uQQ?oc=5",
-       "source": "Hiru News",
-       "published": "2026-11-30T12:26:05+00:00",
-       "summary": "",
-       "tags": [
-        "SLT-Mobitel"
-       ],
-       "countries": [
-        "LK"
        ]
       }
      ]
@@ -2204,7 +2192,7 @@
     {
      "name": "StarHub",
      "country": "SG",
-     "hits": 7
+     "hits": 9
     },
     {
      "name": "Telkomsel",
