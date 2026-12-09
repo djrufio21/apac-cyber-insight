@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:32:36+00:00",
+ "generated": "2026-12-09T07:54:21+00:00",
  "date": "2026-12-09",
  "weekday": "Wednesday",
  "week": 50,
@@ -28,8 +28,8 @@
   },
   {
    "label": "APAC threat stories",
-   "value": 74,
-   "delta": 3,
+   "value": 72,
+   "delta": 1,
    "note": "naming an APAC country, last 7 days"
   },
   {
@@ -43,14 +43,14 @@
   {
    "code": "AU",
    "name": "Australia",
-   "score": 55,
+   "score": 58,
    "band": "Elevated",
    "threat": 30,
-   "compliance": 9,
-   "industry": 18,
+   "compliance": 10,
+   "industry": 23,
    "customer": 2,
-   "total": 59,
-   "delta": 27
+   "total": 65,
+   "delta": 30
   },
   {
    "code": "IN",
@@ -59,9 +59,9 @@
    "band": "Elevated",
    "threat": 4,
    "compliance": 59,
-   "industry": 31,
+   "industry": 32,
    "customer": 0,
-   "total": 94,
+   "total": 95,
    "delta": -15
   },
   {
@@ -79,26 +79,26 @@
   {
    "code": "KR",
    "name": "South Korea",
-   "score": 31,
+   "score": 30,
    "band": "Active",
-   "threat": 17,
-   "compliance": 0,
-   "industry": 17,
+   "threat": 15,
+   "compliance": 1,
+   "industry": 20,
    "customer": 0,
-   "total": 34,
-   "delta": -19
+   "total": 36,
+   "delta": -20
   },
   {
    "code": "SG",
    "name": "Singapore",
-   "score": 27,
+   "score": 28,
    "band": "Active",
    "threat": 3,
    "compliance": 13,
-   "industry": 11,
+   "industry": 13,
    "customer": 18,
-   "total": 45,
-   "delta": 7
+   "total": 47,
+   "delta": 8
   },
   {
    "code": "MY",
@@ -115,14 +115,14 @@
   {
    "code": "PH",
    "name": "Philippines",
-   "score": 12,
+   "score": 11,
    "band": "Quiet",
    "threat": 1,
-   "compliance": 17,
+   "compliance": 16,
    "industry": 1,
    "customer": 0,
-   "total": 19,
-   "delta": -4
+   "total": 18,
+   "delta": -5
   },
   {
    "code": "TH",
@@ -137,18 +137,6 @@
    "delta": -2
   },
   {
-   "code": "VN",
-   "name": "Vietnam",
-   "score": 5,
-   "band": "Quiet",
-   "threat": 1,
-   "compliance": 4,
-   "industry": 0,
-   "customer": 2,
-   "total": 7,
-   "delta": -19
-  },
-  {
    "code": "ID",
    "name": "Indonesia",
    "score": 4,
@@ -161,15 +149,27 @@
    "delta": -8
   },
   {
+   "code": "VN",
+   "name": "Vietnam",
+   "score": 4,
+   "band": "Quiet",
+   "threat": 1,
+   "compliance": 3,
+   "industry": 0,
+   "customer": 2,
+   "total": 6,
+   "delta": -20
+  },
+  {
    "code": "HK",
    "name": "Hong Kong",
    "score": 2,
    "band": "Quiet",
    "threat": 0,
    "compliance": 1,
-   "industry": 2,
+   "industry": 3,
    "customer": 0,
-   "total": 3,
+   "total": 4,
    "delta": 0
   },
   {
@@ -180,38 +180,22 @@
    "threat": 0,
    "compliance": 0,
    "industry": 0,
-   "customer": 1,
-   "total": 1,
+   "customer": 2,
+   "total": 2,
    "delta": -4
   }
  ],
  "top": [
   {
-   "title": "South Korea's financial sector continues to be rocked by data leaks.",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcnZubV9TV2l0QjNwc1FWbW9EaXZDTHdQN2hidldFTzQ5NUJXZWh3VjZHWkQ2TFh0aUtoeVBROURuWC1BdlpPQ3hFc0FJb0RzTnM1MmR1eDVfRVNUQnFaTkhESmVKbVpnZWtUeTBfanc1MXFWb1dhYS1mWXZfSGxYUktXZVdnbnNJSmpTQ3FkZHpmMEpUZzlpQQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-08T13:22:47+00:00",
+   "title": "AI fuels more cyber attacks as Australia Post breached",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXZQbmhPME9xVGpVcjQwajQzNmtZUGRkUEhqdDJKOTlRM1duT05fZ3JOOTBkMUstMExoSHY1QjZGRjVKZFZISEU3S3hYM05kOWxsQXhHamZzWWlFOVpSaVhNa2xheWJmamVtTnhJOXhnMUNqbHlzT3dLN2IwRmtKME5nc1o4T2g4X056M3RqMWxURW95QThkVG5IWGxxU0pZY2RhTXQxMFF4NVlf?oc=5",
+   "source": "Redland City Bulletin",
+   "published": "2026-12-09T00:46:15+00:00",
    "summary": "",
    "extra": "",
    "tags": [
     "Breach",
-    "APAC"
-   ],
-   "countries": [
-    "KR"
-   ],
-   "lens": "threat",
-   "section": "APAC Watch"
-  },
-  {
-   "title": "Australia Post cyber breach hits millions",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbE9sQ1RicjBIR3N5Q3R1OTRiODZEbjgyNENnckVfM0pPWU8yWndKVnNIRDF5RndZYmJ6SjBmakpUcGlBNzhvTFR3NlpKY1dDbmlUdDluZENTTlFsUk90ZnZRaGRNc0F4akVPNjZ6QURUTHljdEJjd1VVY1NFN2ZYVWNNYjkzVGM5SFZ5bzFMcXBFQzRlX0V0VTFUMV8xZ1ZkTk1pZXFtN2tNbzdmNWQ3T2xUSkIyOWd2OFhKc2hDZElXbTJzd0pBRlo0N1pKYUw3dndyTklpN25Wb0VXTjZySzhLMGljRG1ZOHpTTUZBU2VvZlpheXfSAfsBQVVfeXFMTmkzeEtGZXhnVTZGRERDMGNFSWlWa2VHeGM2X211VS02VEthc0xRcnBWLTEyc0NjelZtRGtHNGhGWTNNd0FndldYQl9uVlRCWjhETGtHWFhIM05xbVhsRy1sZUoxRVhSckItWW91TjZyWTdBYkl2SG1RRVhUUlNkV3c2WWxjVXBHdEFWZHBRQ0RWUDg3T2FVRXR4UklzcFljQktRMWZFYV9XOFpVM3BLelhvVUVya2dTYU9raGhtT0xHMjhhTTZsLV9xNl82a2xDbEI2RHJmWHIyeHJtTEVPN05fbFd6aWdac0FXZ1IzTzh0NWlrWE56aXY1UUU?oc=5",
-   "source": "News24",
-   "published": "2026-12-08T12:56:15+00:00",
-   "summary": "",
-   "extra": "",
-   "tags": [
-    "Breach",
+    "AI",
     "APAC"
    ],
    "countries": [
@@ -221,10 +205,26 @@
    "section": "APAC Watch"
   },
   {
-   "title": "SEBI WhatsApp Scam Alert: Regulator Teams Up With Meta to Flag Investment Frauds",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmhPdmtPRVpxNGlpRWxzbnVKa1JTVnktTENYSXJ6YTc3aGhkOUlRZzN4ZWlNZEtXOEFlT3V3a01SWUZueGZra1dqaHN4SXo0cUNXS25KejJjc0UzMHRUSEJhOEppOEpCUmlTekFmS09pR0tocW83RUZoTkNTcDhBcllQcWE4SFhPWmc?oc=5",
-   "source": "theopenpress.in",
-   "published": "2026-12-08T19:33:32+00:00",
+   "title": "Australia Post hack hits 5m as Woolworths stays offline",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkhwdllrZ0VhNE1CYVRZMGtNZUpPV3VsNWdqWUNZOUVBcW1sZjgwVkZrSXkwN1Jzb0JMR1FqSWUwM0UtdDU4WTBEcGNHSmtvd3F0OFdyZ2s4TG1JX2NLLVc3UjJ2OXNIdEJLMzBidDZUU0RoaG03SlduSFhXOVlOX0daYkQtMEJZSmc?oc=5",
+   "source": "Mediaweek",
+   "published": "2026-12-09T00:21:56+00:00",
+   "summary": "",
+   "extra": "",
+   "tags": [
+    "APAC"
+   ],
+   "countries": [
+    "AU"
+   ],
+   "lens": "threat",
+   "section": "APAC Watch"
+  },
+  {
+   "title": "WhatsApp to help Sebi curb scam alerts as regulator targets online investment fraud",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFBxZTRJY3FuaGhGMU9ya0pVUENHTDJ6dzd6eElSaFdlbk42UlV1MHdMMWgyQm1NM0E1VVRPX180V243Zmo2dGQ2ajdyTlloODQzeEM4d2EtM3U1RDZyUnpjS3FrY1c2RHpfdVFKNWVPc1FUeDRiZVlGVGt6QWJxT1Z2ODQyVUNRcFVyYVo3Qm1kSTkxMU9ocHRZcmp1ekJxZDQ2QkxnU0pzek1LRW5fUWRQX3ExemRiM29GNmNrOFBoQnIyS0xnNzBRN3JVMlFzVVkxS3YybmXSAd4BQVVfeXFMTmJRRHFva09ua0lXdVBDTDBpbWpHckRDVUtEb0k5NnY2Y1FnV3F4Y0hDdHlzOE1icG9kdU9PeXR4LUs1SkcxS0ZndGdlVDFraUVfTGlkRDVjcWQzM1VSRzI3SFljcHl3YnBuRXFkQ0xrWFR3QjRFeHU4R28xMUNDNnpwN2xWc3dLalpLTldwZnZCM0xJbGJ0LWp2QWp5aGxrTGx2UU00LVdyMFRkZmJycllYUU8zRW00dkxUUHVDVUVsZklCYjJUQ2M1NWhyZ3pVOXl3Y25ZT3pwSE5jSEV3?oc=5",
+   "source": "Telegraph India",
+   "published": "2026-12-08T23:45:59+00:00",
    "summary": "",
    "tags": [
     "Finance",
@@ -257,25 +257,25 @@
    "section": "Financial Sector"
   },
   {
-   "title": "Korean payment app PAYCO suffers data breach affecting 6 million accounts",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tX2p0cHp1RjNzQzJjMmM0a2hQSXhRQTEzamdiV0RWVU5ZZFhLR1l2QlJ1UkZLM29yWnNCSjZnSTRIdkNQRW1fR2Q5ZHljZ1c3VTBfMUIwZXdRYjZrWHVWUkdXRkFaanNPbjJLdTUydnFfZFhOVkN5V0tn?oc=5",
-   "source": "KED Global",
-   "published": "2026-12-08T18:16:33+00:00",
+   "title": "Australia warns of AI-fueled cyberattacks after major data breaches",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2Q4WmdtMXJJX3daMUlJZ1Q5bHdoaWw5NnlMZ25MRUV6bC1WNkVvTVI0US1heUg4RXI5aXN2RDV3ZlRjUVZHNk9zbzVueEVKZFF5YzR5VWpxYkdPZ1NFVWt5VXgyVXdWNnFLamVGNklsaTZ5c3ZLejR1bEFjejJGYldCSGItVkdXTDNKczMzQl9ySjdqMlVCb3drZmUzaFNDZUE?oc=5",
+   "source": "samaa tv",
+   "published": "2026-12-09T06:17:42+00:00",
    "summary": "",
    "tags": [
     "Telecom"
    ],
    "countries": [
-    "KR"
+    "AU"
    ],
    "lens": "industry",
    "section": "Telecom"
   },
   {
-   "title": "Telstra’s space villains strike back in new network security campaign",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORWQ0Q083a2xIcFZTdmJoVEVha2lnR2ZzckRYc2pNcDBQQkhGRDFhRTVNMU9GRDVYNXVRS2VQTjMyaEVMTzlpMEhTSTdhazcybHRlRmRKN3g2NGxrZkwtekNJcHZZLUFra1F5S0xOZjZ3QjZtbjJBRTg1MTV3OEZicHB4aTN1MlVwdzB4OXEtUS14SkhZV3g4clBJNFpEXy14d1JOd1NaYWV3UGFJY1B2WFlXNHRWeHMyei1pVU9QdmttTkN2WFQ5dGhITmJPSS1iWGp3?oc=5",
-   "source": "Creative Review",
-   "published": "2026-12-08T09:01:49+00:00",
+   "title": "Independent Telstra Speed Test Adds AI Outage And Router Diagnostics Ahead Of Christmas",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaDRlb01LandRMzFKTzdiX1M2RzdLWUtaM3hVY21iVVg2MXhjdzFQRjVjbDByTzVkU295aUUtYkdpMlFJdm5FYUJtNGl5SDRGUXEtSWpJMGd4NzNKV0s1cnI4bl9XVnp6SHFmb2Ewbzg3aDN5cTIzWUlHTFY0TzB6RndGNEF6anhiWjRZRzhGWHEwM0tHMEdrQlRGdjZCNnBBYjNMOTd2Zk5xSFFmV2wyOUlR?oc=5",
+   "source": "SMBtech",
+   "published": "2026-12-09T06:51:44+00:00",
    "summary": "",
    "tags": [
     "Telstra"
@@ -359,21 +359,23 @@
      "name": "Breaking Threats",
      "stories": [
       {
-       "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-       "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-       "source": "SecurityWeek",
-       "published": "2026-12-08T11:53:13+00:00",
-       "summary": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
+       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+       "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+       "source": "Krebs on Security",
+       "published": "2026-12-09T00:42:14+00:00",
+       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
        "extra": "",
-       "tags": [],
+       "tags": [
+        "Zero-day"
+       ],
        "countries": []
       },
       {
-       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-       "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T11:39:46+00:00",
-       "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for…",
+       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+       "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T22:56:57+00:00",
+       "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve…",
        "extra": "",
        "tags": [
         "AI"
@@ -381,33 +383,359 @@
        "countries": []
       },
       {
-       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-       "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-       "source": "BleepingComputer",
-       "published": "2026-12-08T11:35:20+00:00",
-       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+       "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+       "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+       "source": "Dark Reading",
+       "published": "2026-12-08T22:35:06+00:00",
+       "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
        "extra": "",
        "tags": [
-        "Exploited"
+        "Exploited",
+        "Zero-day"
        ],
        "countries": []
       },
       {
-       "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-       "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T11:20:18+00:00",
-       "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as…",
+       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+       "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T22:26:09+00:00",
+       "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+       "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T21:55:55+00:00",
+       "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
        "extra": "",
        "tags": [],
        "countries": []
       },
       {
-       "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-       "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+       "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+       "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+       "source": "Dark Reading",
+       "published": "2026-12-08T21:38:32+00:00",
+       "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "UK unveils rules to ban children under 16 from social media starting in May",
+       "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+       "source": "The Record",
+       "published": "2026-12-08T21:30:00+00:00",
+       "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+       "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+       "source": "Dark Reading",
+       "published": "2026-12-08T21:19:05+00:00",
+       "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+       "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T20:55:48+00:00",
+       "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+       "extra": "",
+       "tags": [
+        "Supply chain"
+       ],
+       "countries": []
+      },
+      {
+       "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T19:55:16+00:00",
+       "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Texas Workforce Commission down for days amid account hijack reports",
+       "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T19:34:56+00:00",
+       "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+       "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+       "source": "The Record",
+       "published": "2026-12-08T19:23:00+00:00",
+       "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+       "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
        "source": "SecurityWeek",
-       "published": "2026-12-08T10:50:20+00:00",
-       "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes…",
+       "published": "2026-12-08T18:58:50+00:00",
+       "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+       "extra": "",
+       "tags": [
+        "Zero-day"
+       ],
+       "countries": []
+      },
+      {
+       "title": "New macOS malware hides remote access behind virtual display",
+       "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T18:55:03+00:00",
+       "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+       "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T18:41:02+00:00",
+       "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+       "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+       "source": "Dark Reading",
+       "published": "2026-12-08T18:37:33+00:00",
+       "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+       "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+       "source": "The Record",
+       "published": "2026-12-08T18:08:00+00:00",
+       "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+       "extra": "",
+       "tags": [
+        "Breach",
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+       "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+       "source": "BleepingComputer",
+       "published": "2026-12-08T16:41:24+00:00",
+       "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+       "extra": "",
+       "tags": [
+        "Breach"
+       ],
+       "countries": []
+      },
+      {
+       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+       "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+       "source": "The Hacker News",
+       "published": "2026-12-08T16:41:03+00:00",
+       "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI…",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+       "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+       "source": "SecurityWeek",
+       "published": "2026-12-08T16:29:40+00:00",
+       "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+       "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+       "source": "SecurityWeek",
+       "published": "2026-12-08T16:00:00+00:00",
+       "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food…",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+       "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+       "source": "The Record",
+       "published": "2026-12-08T15:45:00+00:00",
+       "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+       "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+       "source": "Dark Reading",
+       "published": "2026-12-08T15:35:21+00:00",
+       "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "California lawmakers push aggressive new AI safety legislation",
+       "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+       "source": "The Record",
+       "published": "2026-12-08T15:08:00+00:00",
+       "summary": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+       "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+       "source": "SecurityWeek",
+       "published": "2026-12-08T15:02:56+00:00",
+       "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      }
+     ]
+    },
+    {
+     "name": "APAC Watch",
+     "stories": [
+      {
+       "title": "AI fuels more cyber attacks as Australia Post breached",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXZQbmhPME9xVGpVcjQwajQzNmtZUGRkUEhqdDJKOTlRM1duT05fZ3JOOTBkMUstMExoSHY1QjZGRjVKZFZISEU3S3hYM05kOWxsQXhHamZzWWlFOVpSaVhNa2xheWJmamVtTnhJOXhnMUNqbHlzT3dLN2IwRmtKME5nc1o4T2g4X056M3RqMWxURW95QThkVG5IWGxxU0pZY2RhTXQxMFF4NVlf?oc=5",
+       "source": "Redland City Bulletin",
+       "published": "2026-12-09T00:46:15+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "Breach",
+        "AI",
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Australia Post hack hits 5m as Woolworths stays offline",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkhwdllrZ0VhNE1CYVRZMGtNZUpPV3VsNWdqWUNZOUVBcW1sZjgwVkZrSXkwN1Jzb0JMR1FqSWUwM0UtdDU4WTBEcGNHSmtvd3F0OFdyZ2s4TG1JX2NLLVc3UjJ2OXNIdEJLMzBidDZUU0RoaG03SlduSFhXOVlOX0daYkQtMEJZSmc?oc=5",
+       "source": "Mediaweek",
+       "published": "2026-12-09T00:21:56+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Australia Post cyber breach hits millions",
+       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM0xYUlp4Z3VZZU9qc1plVlNKamhhanNEWU1DMHdDaUtPSFUzRmpsV1dJbkJpcEhzR1AxZGhZdWdLWUhqc1VjUjBCenRMbDd0NzhhR2dSOU1WQ3JjNVVXMGs4MGlRbVlGM2Z4T2Jod29qclczV3owZXFiek9kX0REOEx1dlA0bDFpUmhyMGI2NmxxQW1nNkNjNEVCaGlESDBBLVR5NERULWc5SjVsOVpPNm02aWNNMFd5QWZhZkU5RUlQSmNsWFBXUXFJdXB2YnRiTnVMTWRpQ0ltTU9jSWl2NlNaak44MDNpdFozWk1GejBRS0hkc1paZDFTVEliZXdoQWtnbHZmVWF5a0tQ0gGSAkFVX3lxTFAyb1ZGV19TNXNtOEhVd1ZDd2hqOVNPaDRUQmg4TkNzcEYxUVJlT2FLQUw3ajNhUHQ3S1JwUm04LVF0TDhxVm9IeGpJV3YyMG1icEFDVjY1VnU3VmIxR2hFdGtrU2lrRnBvbTdZZTlGak8tVGdRcWZJN3FCMndmcHVrbC05eUFPakJUWlQwN2htNkJPWFlhYW1hTW81VDBQYTBtZ0F3YWR1ci1nQ0pmWFpzQldPanNuRE1lMFF3TTdVcEJnZTBrTEdIRmtGS0JZV1l3YmFyOFVCaXhiYUJ4V1dFamdXd2dJLUFYRFVSSjVnVXFmWTVoR0VzSUxCS1I1Rjg4cDF1Zl9BU2twVjdjV3lfaFE?oc=5",
+       "source": "News.com.au",
+       "published": "2026-12-09T00:00:00+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "Breach",
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Australia’s Woolworths says online services remain offline after cyberattack",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDJjeGdMUG9hSGw2VkNMbG1YeUpYUm9WQ2xGS2x0REM0dkQwYlVHXy1BRThEaVhPWk10blBYT0pJOENMcXNPd1V6WmM0NGcxaGxsb1NOOUJrdEt2Qzh6RkpVR0xHQkdSTzhZRlRzVlQ5OUt2a3YzUjE1U0FZOWh0VUEwbnloTmgzWllTVFN4akV6SUlsLUJfLVdEUzZlaEFnZjNrbjQtdw?oc=5",
+       "source": "WDEZ",
+       "published": "2026-12-08T23:27:38+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "‘Nobody is safe’: Cyber expert’s stark warning after Woolworths, Australia Post incidents",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa210OXhEQVpudUlrN1Y3MVBRYXhpWFlMQUs5SHI3UkZ3c2dxX25rNUdQTkJRMHl3WnRlSXNTanNDVGpXbXFKdk5paU5ITFBjbFNRellsRExSQkFBeGR6S195LWRGb3RHQjhCUzdRTlRCWlFsWXVPYy0tVkNCSDdDbDNjWkVUTnlkSXVFOVdNaFR4Z1VoX1pHbER4eng2TzZZeWp1dFBlcmZCVjZzb1MxdEJ0dw?oc=5",
+       "source": "Nine.com.au",
+       "published": "2026-12-08T22:01:29+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Cyberattack leaks personal information of 5.7M users of South Korean digital wallet service provider",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR1dIcmh6cHFXa25UX0FjUHdUZWhGSWhJMWMtdHZXZkZkZ2gwTlV1RkxoQmlHVVBabzR1alJzSFpreHFTYThLbTVUV3FmTUdYVGxRVl9yYVVGeWRDNnRON3hUOENKQm5INUQ3T3JHakdONklyUjVxR0l1aEdSc1FaS0NZXzNZOFlhR29pdWZyZG40THhydl9YNUp5UzQyaC0zdXpNSW1KcV9mYnE2WHFIWmJKU0JKTm5IOEYydEVXTGQyUU5IVTVwN1dnWUhlQ1F2eWZkNzRDLVVvdEJOQWc?oc=5",
+       "source": "Anadolu Ajansı",
+       "published": "2026-12-08T15:46:06+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "Breach"
+       ],
+       "countries": [
+        "KR"
+       ]
+      },
+      {
+       "title": "South Korea: Cyberattack exposes data of approximately 6 million customers.",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVQzenZjNjEtSzhTOFhuYVZJLUExeDFUbXU3NE9MclhPcVFBanZCNnZEdU5oWjhxWGZDX3JySVNKM0dxLS1SMmpzbFJDQmVnM3hZaC0ya1lLYUN0Y0hIbkxHTTc0OGJxanViVWVFckREUkt6WTJQb3BmeFNfcDk1YzdDZXpNNmlaRE1RU01hMy1vbEU?oc=5",
+       "source": "Vietnam.vn",
+       "published": "2026-12-08T13:29:59+00:00",
+       "summary": "",
        "extra": "",
        "tags": [
         "APAC"
@@ -416,240 +744,6 @@
         "KR"
        ]
       },
-      {
-       "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-       "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T10:49:13+00:00",
-       "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction…",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-       "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-       "source": "SecurityWeek",
-       "published": "2026-12-08T10:40:24+00:00",
-       "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-       "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-       "source": "SecurityWeek",
-       "published": "2026-12-08T10:30:19+00:00",
-       "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Australia Post discloses data breach affecting 5 million customers",
-       "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-       "source": "BleepingComputer",
-       "published": "2026-12-08T09:57:06+00:00",
-       "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-       "extra": "",
-       "tags": [
-        "Breach",
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-       "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-       "source": "SecurityWeek",
-       "published": "2026-12-08T08:57:35+00:00",
-       "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
-       "extra": "",
-       "tags": [
-        "Breach"
-       ],
-       "countries": []
-      },
-      {
-       "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-       "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T08:48:17+00:00",
-       "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's…",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Woolworths shuts down website, online shopping after new breach",
-       "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-       "source": "BleepingComputer",
-       "published": "2026-12-08T08:38:40+00:00",
-       "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-       "extra": "",
-       "tags": [
-        "Breach",
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-       "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T07:44:42+00:00",
-       "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\"…",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-       "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-       "source": "BleepingComputer",
-       "published": "2026-12-08T07:36:09+00:00",
-       "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-       "extra": "",
-       "tags": [
-        "AI"
-       ],
-       "countries": []
-      },
-      {
-       "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-       "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-       "source": "The Hacker News",
-       "published": "2026-12-08T06:10:57+00:00",
-       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The…",
-       "extra": "",
-       "tags": [
-        "Exploited"
-       ],
-       "countries": []
-      },
-      {
-       "title": "AARP takes systems offline over AI-related security concerns",
-       "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-       "source": "BleepingComputer",
-       "published": "2026-12-08T01:25:53+00:00",
-       "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-       "extra": "",
-       "tags": [
-        "AI"
-       ],
-       "countries": []
-      },
-      {
-       "title": "State Department confirms cyberattack on diplomat payment system",
-       "link": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-       "source": "The Record",
-       "published": "2026-12-08T00:00:00+00:00",
-       "summary": "The State Department said it recently discovered a cyberattack on the SHIFTS system used by U.S. embassies to distribute funds for housing, transportation and pay.",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-       "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-       "source": "Dark Reading",
-       "published": "2026-12-07T22:53:21+00:00",
-       "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-       "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-       "source": "BleepingComputer",
-       "published": "2026-12-07T22:32:02+00:00",
-       "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-       "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-       "source": "BleepingComputer",
-       "published": "2026-12-07T22:15:18+00:00",
-       "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-       "extra": "",
-       "tags": [
-        "Breach"
-       ],
-       "countries": []
-      },
-      {
-       "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-       "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-       "source": "Dark Reading",
-       "published": "2026-12-07T21:35:47+00:00",
-       "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-       "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
-       "source": "The Record",
-       "published": "2026-12-07T20:44:00+00:00",
-       "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
-       "extra": "",
-       "tags": [
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "HashiCorp GitHub breach exposes keys used to publish software",
-       "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-       "source": "BleepingComputer",
-       "published": "2026-12-07T18:25:28+00:00",
-       "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-       "extra": "",
-       "tags": [
-        "Breach"
-       ],
-       "countries": []
-      },
-      {
-       "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-       "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-       "source": "Dark Reading",
-       "published": "2026-12-07T18:20:28+00:00",
-       "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-       "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-       "source": "The Hacker News",
-       "published": "2026-12-07T17:50:04+00:00",
-       "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter…",
-       "extra": "",
-       "tags": [
-        "Breach",
-        "AI"
-       ],
-       "countries": []
-      }
-     ]
-    },
-    {
-     "name": "APAC Watch",
-     "stories": [
       {
        "title": "South Korea's financial sector continues to be rocked by data leaks.",
        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcnZubV9TV2l0QjNwc1FWbW9EaXZDTHdQN2hidldFTzQ5NUJXZWh3VjZHWkQ2TFh0aUtoeVBROURuWC1BdlpPQ3hFc0FJb0RzTnM1MmR1eDVfRVNUQnFaTkhESmVKbVpnZWtUeTBfanc1MXFWb1dhYS1mWXZfSGxYUktXZVdnbnNJSmpTQ3FkZHpmMEpUZzlpQQ?oc=5",
@@ -663,21 +757,6 @@
        ],
        "countries": [
         "KR"
-       ]
-      },
-      {
-       "title": "Australia Post cyber breach hits millions",
-       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbE9sQ1RicjBIR3N5Q3R1OTRiODZEbjgyNENnckVfM0pPWU8yWndKVnNIRDF5RndZYmJ6SjBmakpUcGlBNzhvTFR3NlpKY1dDbmlUdDluZENTTlFsUk90ZnZRaGRNc0F4akVPNjZ6QURUTHljdEJjd1VVY1NFN2ZYVWNNYjkzVGM5SFZ5bzFMcXBFQzRlX0V0VTFUMV8xZ1ZkTk1pZXFtN2tNbzdmNWQ3T2xUSkIyOWd2OFhKc2hDZElXbTJzd0pBRlo0N1pKYUw3dndyTklpN25Wb0VXTjZySzhLMGljRG1ZOHpTTUZBU2VvZlpheXfSAfsBQVVfeXFMTmkzeEtGZXhnVTZGRERDMGNFSWlWa2VHeGM2X211VS02VEthc0xRcnBWLTEyc0NjelZtRGtHNGhGWTNNd0FndldYQl9uVlRCWjhETGtHWFhIM05xbVhsRy1sZUoxRVhSckItWW91TjZyWTdBYkl2SG1RRVhUUlNkV3c2WWxjVXBHdEFWZHBRQ0RWUDg3T2FVRXR4UklzcFljQktRMWZFYV9XOFpVM3BLelhvVUVya2dTYU9raGhtT0xHMjhhTTZsLV9xNl82a2xDbEI2RHJmWHIyeHJtTEVPN05fbFd6aWdac0FXZ1IzTzh0NWlrWE56aXY1UUU?oc=5",
-       "source": "News24",
-       "published": "2026-12-08T12:56:15+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "Breach",
-        "APAC"
-       ],
-       "countries": [
-        "AU"
        ]
       },
       {
@@ -725,21 +804,6 @@
        ]
       },
       {
-       "title": "NVIDIA GPU Vulnerability Exploited in Cyberattack on South Korea's AI Data Center, Customer Data at Risk",
-       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcm5paVJfZi1oTWZIUHNjRWVZUmxDNGhhdUV1NG40UkNDekoyNmFYMHRMRnBhdWUtMU93Q0FzekdCQVgxWnRwNGZDS1BPX3RjdUszNlRSWlZ2eEZQbTlseUgxMUdmM3JRbDVyNlB6OHRFNE5rY3RLcjNKYW56VnJNSktYbkxxVnVRZ3FzVjVpbHRTLWd4ZE9OQmtOVHZIVUw1Si1oVDY1Y3pRYl8wNVo1NWRFamdFU0hrc0JkZmViUQ?oc=5",
-       "source": "International Business Times, Singapore Edition",
-       "published": "2026-12-08T10:59:16+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "AI",
-        "APAC"
-       ],
-       "countries": [
-        "KR"
-       ]
-      },
-      {
        "title": "Japan Closer: Yakiniku King Drops Customer Data After 10.79 Million Records Leak",
        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRXJMVGdmQzJVdWFkQXpSSDBGd1FsczM2bzJJWWMxU3g2Qm94Wkd0OVlLS2ZnZDlGRnk5UGRzWFpHajJYOFg0OEVxRTJjeDFQVmc?oc=5",
        "source": "매일경제",
@@ -770,7 +834,21 @@
        ]
       },
       {
-       "title": "Australia Post confirms hackers accessed 5 million customer records",
+       "title": "Australia Post cyber attack: Customer and employee information exposed in security incident",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5",
+       "source": "7NEWS",
+       "published": "2026-12-08T10:28:00+00:00",
+       "summary": "",
+       "extra": "",
+       "tags": [
+        "APAC"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Australia Post has serious questions to answer over delayed hack response, says AG",
        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUMtZFRjM3lmR1l1X0VaNWVFYy1mZlhQNFRrYVFSUWpzWWttbWFVMVNYWVk3NEsxcG40SWpqN0MzLUpfenN4YUZCRXRMaC1tc1REdEV3dGIyRFpYYzVsZW9pdW5SSXF0NmRIdy02NmcyNFNpUGs3enIxM0VRMVBzd1g3QzJDSkg5enFOWVpoR0RVVmpPRnUtZW0tV0hHcDBvcF90QWhYRmZFdTI2SzRvZ1VGS3I3SG4xcmpKTEZSejZNTnNJRUJ4ZDN3?oc=5",
        "source": "SMH.com.au",
        "published": "2026-12-08T09:47:02+00:00",
@@ -782,98 +860,24 @@
        "countries": [
         "AU"
        ]
-      },
-      {
-       "title": "Was my data in the Australia Post hack? What was taken, who is affected and what to do",
-       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVlieGlWRzJEbHBILWxqcjY4ejRCZW1BVUFaYzlmYmZROE5USU5jcnZfVl9uXzNJSUJmVDBoMDdqd05JUkYxQzVFWlBoWmVpcDNsY3pLTUx1UXlsdFFMTjNCUkZFV2lIOThzdGZpbDFMbkhTUFFCNFB6SW1hUF9jcWxGSktNU2kxUzNiaEx6NUduT0w0V3k3MTdZUDYxRmZ6LVFqQ0NWV2VtSmd0X05aaXQwR2tvNEdpU2Mw?oc=5",
-       "source": "Nacionale",
-       "published": "2026-12-08T09:28:36+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "Australia Post embarrassed after hackers deliver data in a fast and convenient manner",
-       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamdlUU12cjIyWFpTUVNiZ0FrM3pCWWEwZFFpWUdkSU9pMHFFMGc5ZnpneVVoU0gtWFZaR25QSjJZMVltbnRIdDlXeDVjNzFxMDkzT3ZHSzVpSU52RWk1Vk9paHhPU0F5VHgtSlFyRUdBcGZMYl9iTGFBSVBJS0ZiTGlmRXd6TmhoRElJNkRCdFhDTTl2TU9NY3FwME9QU0ct?oc=5",
-       "source": "Striving for mediocrity in a world of excellence",
-       "published": "2026-12-08T09:13:42+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "Australia’s Monash IVF finds cyberattack compromised sensitive information",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZklEVGY1VDJibHVkWXZ6dTVhNXVwUVJ2NG1ZNDV3dEk5YVNzaW4tMW9YMXJUOUpjWHhYVmZKZWE0QlZ0UnRmTGlKYXMxcV8yZXRJNUxkbm81ZlVoR25rUEE5dVc1NGhYU2ZTWE5RSHNjRDlyMnNrZ3gzcFhSNndJdmp1aFpUeGRrY3hNaWlXUjQwQnB3XzNGNHhR?oc=5",
-       "source": "SRN News",
-       "published": "2026-12-08T08:36:23+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "Australia’s supermarket giant Woolworths hit by second cyberattack, online shopping halted",
-       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GWE10dzFJSVFneEJXZ1BYREVVUDBMclB0bzIwMVljS185Z0QxR1ZjdXREbFpnckJNYk42cW9wYWFLLWJ4R1EyTF9aUWd2dklvRGFj?oc=5",
-       "source": "شبكة تواصل الإخبارية",
-       "published": "2026-12-08T08:01:54+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "APAC"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "South Korea’s NHN Payco says data breach exposed personal information of about 6 million users",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTUdBN2NfMkFYQ1JvZmlDMWt5VEJpX1lNVjdCaVdwTVhLcC12NllneWJWLS1NZDhkN0pFTTJiRXNheFRIMTZLSkxOQkdjWHpVSURrZDE2UUJOdTBpbkp1NklmOFZ5LXF1RmVDbURQbzh4RkVlRHUxLTNOSVppS054OGFld1dDLUFHY3pkczlCNGF2OUdMbDh6ZDVRcWNSVVRXWHR1OE4tX21kUS1yMkdnQ0t6N0VVR2s1dnVJa3A0NTNwMlpJNnYyYkdDRllzVnkyalFF?oc=5",
-       "source": "The Straits Times",
-       "published": "2026-12-08T06:10:00+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "Breach",
-        "APAC"
-       ],
-       "countries": [
-        "KR"
-       ]
-      },
-      {
-       "title": "South Korea seeks AI edge against hackers as cyber strategy shifts",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2Z3ZlB6NGZ5ckVDRjRZRUlFeEFWUzNDZmpaWHBqQXIzVkJPMjhkQkNrQzJQMGgwbVVxMjlXbHpBeFVWdXJDZm15M1AyUjVKazFWa0pIclhvV2xkT090cVJBT1F5TnFhZU9wMlUwbnUyUWxucFI2Mlo5OV9fX0lQLW0zMk51bW1WWmp2cVBadzEtQzkxNGNDSXdHQ3hDYXVwbi1uS04tTURqYnpfWnhMV3Q2aENsMDVFcFlYbEtoMC1mQTNmZXpmM25uQzB1QdIBWkFVX3lxTFA3bnh0WE53MXFHeS1TVFVBY2w4OXlqNloxWHE5cnR1dTJJMjZqZXJnekRZX2tQZzZMSVE2MDhZVzJPaUNrUVZGQ3FuSnJ4SXhTTHFOanJaYThTQQ?oc=5",
-       "source": "MLex",
-       "published": "2026-12-08T05:27:28+00:00",
-       "summary": "",
-       "extra": "",
-       "tags": [
-        "AI",
-        "APAC"
-       ],
-       "countries": [
-        "KR"
-       ]
       }
      ]
     },
     {
      "name": "Threat Research",
      "stories": [
+      {
+       "title": "ClickFix campaign targets crypto users with AI coding agent",
+       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+       "source": "Microsoft Threat Intelligence",
+       "published": "2026-12-08T19:31:32+00:00",
+       "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users…",
+       "extra": "",
+       "tags": [
+        "AI"
+       ],
+       "countries": []
+      },
       {
        "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
        "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
@@ -979,46 +983,104 @@
         "Phishing"
        ],
        "countries": []
-      },
-      {
-       "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-       "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-       "source": "Unit 42",
-       "published": "2026-12-01T23:00:43+00:00",
-       "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-       "extra": "",
-       "tags": [],
-       "countries": []
-      },
-      {
-       "title": "Threat actors use AI-assisted framework to target Linux systems",
-       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-       "source": "Microsoft Threat Intelligence",
-       "published": "2026-12-01T22:34:57+00:00",
-       "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft…",
-       "extra": "",
-       "tags": [
-        "AI"
-       ],
-       "countries": []
-      },
-      {
-       "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-       "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-       "source": "Unit 42",
-       "published": "2026-12-01T21:45:59+00:00",
-       "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster…",
-       "extra": "",
-       "tags": [
-        "AI"
-       ],
-       "countries": []
       }
      ]
     },
     {
      "name": "Government Advisories",
      "stories": [
+      {
+       "title": "Siemens Mendix OIDC Provider",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "CISA Malcolm",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of…",
+       "extra": "",
+       "tags": [
+        "Breach"
+       ],
+       "countries": []
+      },
+      {
+       "title": "Hitachi Energy RTU500 series CMU",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Siemens Desigo CC, Siveillance Control",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "CEFALY Connected",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Siemens Industrial Edge Management Pro/Virtual",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Schneider Electric Oracle Java SE and OpenJDK",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Siemens Mendix Runtime",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
+      {
+       "title": "Siemens Industrial Edge",
+       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+       "source": "CISA",
+       "published": "2026-12-08T12:00:00+00:00",
+       "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific…",
+       "extra": "",
+       "tags": [],
+       "countries": []
+      },
       {
        "title": "Android Multiple Vulnerabilities",
        "link": "https://www.hkcert.org/security-bulletin/android-multiple-vulnerabilities_20261208",
@@ -1072,10 +1134,10 @@
      "name": "Financial Sector",
      "stories": [
       {
-       "title": "SEBI WhatsApp Scam Alert: Regulator Teams Up With Meta to Flag Investment Frauds",
-       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmhPdmtPRVpxNGlpRWxzbnVKa1JTVnktTENYSXJ6YTc3aGhkOUlRZzN4ZWlNZEtXOEFlT3V3a01SWUZueGZra1dqaHN4SXo0cUNXS25KejJjc0UzMHRUSEJhOEppOEpCUmlTekFmS09pR0tocW83RUZoTkNTcDhBcllQcWE4SFhPWmc?oc=5",
-       "source": "theopenpress.in",
-       "published": "2026-12-08T19:33:32+00:00",
+       "title": "WhatsApp to help Sebi curb scam alerts as regulator targets online investment fraud",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFBxZTRJY3FuaGhGMU9ya0pVUENHTDJ6dzd6eElSaFdlbk42UlV1MHdMMWgyQm1NM0E1VVRPX180V243Zmo2dGQ2ajdyTlloODQzeEM4d2EtM3U1RDZyUnpjS3FrY1c2RHpfdVFKNWVPc1FUeDRiZVlGVGt6QWJxT1Z2ODQyVUNRcFVyYVo3Qm1kSTkxMU9ocHRZcmp1ekJxZDQ2QkxnU0pzek1LRW5fUWRQX3ExemRiM29GNmNrOFBoQnIyS0xnNzBRN3JVMlFzVVkxS3YybmXSAd4BQVVfeXFMTmJRRHFva09ua0lXdVBDTDBpbWpHckRDVUtEb0k5NnY2Y1FnV3F4Y0hDdHlzOE1icG9kdU9PeXR4LUs1SkcxS0ZndGdlVDFraUVfTGlkRDVjcWQzM1VSRzI3SFljcHl3YnBuRXFkQ0xrWFR3QjRFeHU4R28xMUNDNnpwN2xWc3dLalpLTldwZnZCM0xJbGJ0LWp2QWp5aGxrTGx2UU00LVdyMFRkZmJycllYUU8zRW00dkxUUHVDVUVsZklCYjJUQ2M1NWhyZ3pVOXl3Y25ZT3pwSE5jSEV3?oc=5",
+       "source": "Telegraph India",
+       "published": "2026-12-08T23:45:59+00:00",
        "summary": "",
        "tags": [
         "Finance",
@@ -1222,21 +1284,6 @@
        ]
       },
       {
-       "title": "RBI Policy: Will ensure banks' systems stay safe from cyberattacks, AI risks",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEx6OWw4ODdMOVpOSHFmd2t5QXNSWTIwcU5nTjA5T0JSZktaSWRWY1JWNFNqZWFscGFob1g3VmxucGxKR1MtY0xILS1oaHphRkVSQ2VxejN6d1ZQYlV6RHhHNVM0X0V4Y0VFcWpra3BxbF9ITDg0Vk5WYWRBSklBM3FPUURGc3RjRDk4OGY2R2NPSGpZaVRpOExPcWlqeE5CSTVlWG1DaDU0RlozTnlSSE9pVDZnOFZvbW1sYQ?oc=5",
-       "source": "Informist",
-       "published": "2026-12-04T11:10:40+00:00",
-       "summary": "",
-       "tags": [
-        "Finance",
-        "AI"
-       ],
-       "closes": null,
-       "countries": [
-        "IN"
-       ]
-      },
-      {
        "title": "HK financial regulators warn public of scams following data breaches",
        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSy1oS2k3YnhKekh3ZzNEYzdiamdsN1pQcmJCckkyNXdPc1NwLVA2SkdySlduSFM3R0I1SGIzTTNBdGVsN0cwZ0NZeXJSa0tBRzlYd1VEQThLM25QdTd0RTAtRjZQNnZRcVlJaXBiTnlPTzJJUFp0cURibU4yNXpOUTJleWxqUEZPNnAweUJhRFR3am9zalVMbklFZ2ZicTI0bjRYVk1Ubng3dkpoZXFiZFdEZWJ1ZFU?oc=5",
        "source": "The Star",
@@ -1278,26 +1325,27 @@
        "countries": [
         "IN"
        ]
-      },
-      {
-       "title": "Sebi expands tech governance, cybersecurity rules to MII subsidiaries",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX21wTEVqVnFoalBXYW43M0J6aEZ3dFpnLTRHbG0wT0c2MTY1ZU1iZkJhTlhrX2tTS0NUVnBwYnUyR0RBc0dNUXB1LUhSdnZibFNtMUV2aDZvRmJlLWtHWndRaTVOTUhyb1ZLR0JOTnVHU1k5eWJUd1B3OFZqMjhUNm04VmZNb1EzVFMwUWdBRVREc0w4blIzclI1Zw?oc=5",
-       "source": "FlipItMoney",
-       "published": "2026-12-02T06:01:37+00:00",
-       "summary": "",
-       "tags": [
-        "Finance"
-       ],
-       "closes": null,
-       "countries": [
-        "IN"
-       ]
       }
      ]
     },
     {
      "name": "Malaysia",
      "stories": [
+      {
+       "title": "Anwar says AI Governance Bill to complement cybersecurity, data laws",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhYV0Z5LUxnTm5LUENIUnhjUExYX1E3M1NqY2VLY196VGJ4OHlwc1VVZVQzUFBTdmxRcmxBYnM3N0NWeE9IdjVCUGxJSjJhUENEaHB5WS0teUhib2hXcUFKSE5Va2dtY3NfeHNUVjVBWTQ0R0syZ09DcWJzZmlWZFZpTW1jcy00YTJIUXdVVnFqUER6VUdvYW9aNDAtODVpVnk1SlVtR0ZiR211OUJJZXZxazlvZ9IBuwFBVV95cUxPQ1B5WklsSVZiV1FtbTFFN3BxVzh2a1BqOVU0Ukg1cWxoWDYzbHdmcC1oaUVrZU52UFFScW8zeUszT3VZMHVhbWZ6dUFKVWNJZl9raVNnZ3V5VmVnUlBYM3dUVVVSdjJrZ2lLaldWNjNlWGxHWkNIdDF1S2xSQkNiNnNRNmxUV05OVDNMNzd6bVFGZXFCeVpaeUJWRURSS0FPQVFiYmZkTGROclNwRTM2WmwzNTN0QkE1d2pN?oc=5",
+       "source": "NST Online",
+       "published": "2026-12-08T19:41:20+00:00",
+       "summary": "",
+       "tags": [
+        "New law",
+        "AI"
+       ],
+       "closes": null,
+       "countries": [
+        "MY"
+       ]
+      },
       {
        "title": "Ramanan urges MCMC to act on fake TikTok account using his name, Malaysia News",
        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVliSG1MT1BhY3VVbE10LTJTcDRXZVNLeXpHUGQzdUZGUkZOVzdCbDdaZnZ2XzBGMG1iRGV5czlGeVFyOFJxSXFRc0lEZzJyNmhwdHdJLW9zNjg2RWI3eXh5RUlTR0hoMGFRX1JtUzJqT2luMlFWeUh3WkRjWlZZYTd4b3BLbGJCR0hQV3E2SFp2Wm52?oc=5",
@@ -1390,18 +1438,6 @@
        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMThzbWhrWlVpeUZDYlpYY250TWIwOC1oZUNOVUhMRkpLV1dYdnduYXpvU1o1SXhNZG11cTJKWTJGNXhINTlIVFhHSDdTZmxfWmtKSkNXUVFtdGlnbWpvbkkzbFo3bV9sdHNNaTc0Uy1rWDZya2hGWVhFVzBManBGdFlDcGZoMkZJOE1TekpxcEtYcUpjd0ZmVk81S21xNmNJUTJMeTFrdXkzemcyUFlxa1pQRkc?oc=5",
        "source": "Free Malaysia Today",
        "published": "2026-12-02T12:07:00+00:00",
-       "summary": "",
-       "tags": [],
-       "closes": null,
-       "countries": [
-        "MY"
-       ]
-      },
-      {
-       "title": "MCMC has no power to order ‘shadow bans’, says Fahmi",
-       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkpqSzBkVDBIcEtNbV9ITDJtSnBMeEZyZmlheVpjMHF1cEdIRDFRUTFFXy1YREVRMEswRmx5eTdsSTBrMnliZ1MtUXJVanpQVnBxdHpDSVk4OXJFdkEzdXBCVkwxZldEa0FyU1J5WU9VTTBkak9GSGF6ZjJveGRhN05PdmVOVVdPZkkzWXVoMFhfRVY3anJHYkdBY0tpc0cyUms4ZjllemgxTjlzazQw?oc=5",
-       "source": "Free Malaysia Today",
-       "published": "2026-12-02T05:57:00+00:00",
        "summary": "",
        "tags": [],
        "closes": null,
@@ -1520,26 +1556,13 @@
      "name": "Philippines",
      "stories": [
       {
-       "title": "Pag-IBIG Fund, the SSS, and PhilHealth signed a memorandum of understanding to integrate services for Filipino workers, in line with the E-Governance Act and the Data Privacy Act of 2012. The agreement aims to harmonize databases and establish shared service points. | via ANC 24/7 Link to the full story in the comments section.",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3lBa1I0S1BTMGwwSzU1YmE5TXR0VGNiZmt2U1h3cHB4Z3U2RE1TR19MNktwc2dzdkRwS01DMVNkMDZCVjFLc01aRmNVQ2puUEhZenZqTWIwb1VzYmZLREQ2bGtQbzc2OWhBcGFYT0J1WHdGTFl5TEpXNHJqRDdzOEpNUUhJT1BXTUxfbGpmOGNIamVHSmh6Z0ZweHhCckVJUXRWaGJLNFFxMURGXzNtVUZ5VFFGMmR1UmZRZlU0WnJBblJtcWo2NzJpaHBMSTdvV1ZqX2ZNTQ?oc=5",
+       "title": "Philippine News Agency. . WATCH: Cybercrime Investigation and Coordinating Center (CICC) Undersecretary Aboy Paraiso, in a press briefing on Friday (Dec. 4, 2026), reports that the Cybercrime Complaint Center received 152 complaints involving artificial intelligence (AI) in the past year. He also warned the public against the proliferation of fraud involving consumer products and services during the \"ber months\" or the period from October to December. | via Raymond Carl Dela Cruz",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16cnpwV1RINC10Z2xXbkVycjZ1ZHVwa0pVckxrdE01SllTUk1aTkxKWXFNWHFWcjRvUk5nTF92Wi05MWZOWnJkVEJMQ203d1d4Mnh3ZTR5MlhXUzF1YVdCR05vT3ZOS2Fsc1Y0bC1RZlBESHR1QkJtb1FEQ1lzdw?oc=5",
        "source": "Facebook",
-       "published": "2026-12-08T18:18:40+00:00",
+       "published": "2026-12-04T04:47:43+00:00",
        "summary": "",
        "tags": [
-        "Data protection"
-       ],
-       "closes": null,
-       "countries": [
-        "PH"
-       ]
-      },
-      {
-       "title": "CICC, Scam Watch PH team up vs 12 holiday online scams By Raymond Carl Dela Cruz MANILA – The Cybercrime Investigation and Coordinating Center (CICC) and Scam Watch Pilipinas have partnered to intensify public awareness against the \"12 Scams of Christmas,\" as holiday-related online fraud continues to rise. In a press conference at the CICC office in Quezon City on Friday, CICC Undersecretary Renato Paraiso said consumer products and services fraud accounted for the biggest share of holiday-related complaints, with 130 cases or 58.30 percent of the 223 complaints recorded from 2024 to October 2026. \"Walang holiday ang mga cybercriminal. Sa halip, sinasamantala nila ang pagiging abala at excitement ng publiko tuwing kapaskuhan upang makapanloko (Cybercriminals do not take a holiday. Instead, they take advantage of the public's frenetic lives and excitement during Christmas to scam them),\" Paraiso said. During the event, Scam Watch Pilipinas lead convenor Jocel De Guzman presented th",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWMzVkxrZVJ6dUo0bElfWWZlZmpaQTNKellOUE9NWEhuRERyZldFU1BzQmtIVS1NejMtUzFWRTB3X1pvQmVmS0s1d0Z1T2dGRHdBV0lCWElEWjFMWjg0b2tkd3FkT0g1N0VPMHlwUi0tSmdxeEp2UkJ6T0xpUXdlUDNpOWtnU0ZTczlzNU9QUDJheXgyM05NQTlJc3o1SW43VXBiYUtLT1RRNU9wb1A0cDFjLVJNb1VRNmp2cy1GWXYtTmZLSDEySTdneE56UDE5TWRJ?oc=5",
-       "source": "Facebook",
-       "published": "2026-12-04T07:35:03+00:00",
-       "summary": "",
-       "tags": [
+        "AI",
         "Scams & fraud",
         "Enforcement"
        ],
@@ -1600,21 +1623,6 @@
        "countries": [
         "PH"
        ]
-      },
-      {
-       "title": "Philippines Hosts Global Privacy Meeting, Pushes For Trustworthy AI Rules",
-       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNzl4cmVNcU1TSGRTdF9uNVRPNnJ4ODUwWXBTYjVROEJ1WDZVdlQzS1VOUFFfRGZmVlFBUzV6NnRDNnZtNVg2MnRTaTFDQzlGbVlUUDF3OS1CVVNYdTNKUDlBTmxldU9reEhYcmp1dmxCR3BxYzRaMEk5cXJsbWNjR0hHUW41a0d3U3pzbVZaNzl0SjNVNHow?oc=5",
-       "source": "pageone.ph",
-       "published": "2026-12-02T07:38:12+00:00",
-       "summary": "",
-       "tags": [
-        "AI",
-        "Data protection"
-       ],
-       "closes": null,
-       "countries": [
-        "PH"
-       ]
       }
      ]
     },
@@ -1628,21 +1636,6 @@
        "published": "2026-12-07T10:31:55+00:00",
        "summary": "",
        "tags": [],
-       "closes": null,
-       "countries": [
-        "VN"
-       ]
-      },
-      {
-       "title": "Vietnam Personal Data Protection Law: Consent and Penalties",
-       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzRndkJ1TGxROE83aGdaY21MendtZ1hBRm1sUndJdlZQUGI5eDNIcVZLRlBlRnBWYmZVaURZTTZ0RnZYUkpBTjFQaHVoU1JfOGZFay1DaExvMGNFYWRRS3BTQ3QzVnhSRjEySERiNllKQVV1dDkzNHhfekJkSlFiaGwwMjVUUW5nakJiUWJhMTZOUTl4al9lUkc3WQ?oc=5",
-       "source": "Vietnam Briefing",
-       "published": "2026-12-07T06:36:12+00:00",
-       "summary": "",
-       "tags": [
-        "Data protection",
-        "Enforcement"
-       ],
        "closes": null,
        "countries": [
         "VN"
@@ -1665,6 +1658,18 @@
     {
      "name": "Australia",
      "stories": [
+      {
+       "title": "‘31 minutes’: Home Affairs Minister’s staggering cybersecurity warning",
+       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQdlVLc1JiWnZ3dUpEbXZadjB5akFmVFdIOFpUdUdHX3pCOHJpTDU5NzBkbUl4amRja2dwQ2NOdllqVTB6NXRLNWRtU0drLTB4ZGNUbUc3MUpFcWZaZ2YyUWZHOWRvMzdnQ2U0ZWhvVXppT2R5SlJkQ19oMWM0N2tYc0NUcXpGRm1OV3dJZTVpXzNXUko0N1I2UHhWcU1nNEU2eWxfSkVxMTdHTnRzNlZ3dlRYSFJSczY3NEdHdFdxcUlfSEdhcTc2MUJMM01ubW9YbmZyXy1QVkp2WFctWFdNVnNaX1R6Mnd1Y0xIdWN4Q1E4bE03dGRxNWs0d1J0ZTZfVUtLNnJWLU9mZHdoSDk1czZrZ0JnLVk4MlRudkJBMU04eV9sSjlKXzdtTXlENGdlaDdj0gG4AkFVX3lxTE5Ia3RZSVlZOGZMb2xBU0tRX29sRVZwRzFKdm9vdDlIT0RqWTlBNG0zYXR3NVpTMllFcVowQlNPNG1fOWQza2ZGUXlMb1VCMmJLYjFTTW5QUDJCaXloWHYwRmJ5Mkw4dEVPVnhzYXN0am1BT3lhMUtmSXdVa1BLajMyR3B4aGlZd2R3QVdzcUpBOUMzZ1pVNFhfaDFnNDFWLTZ5S3plZ0ZZZTlMT3hUNml5SVNia0R5eHZMWDNmdXhRMEJXRXJkTnFHSGppdGtsaERjZFFMcGV5RzNUQW0wRS05SEphS0N3b0dSVXVjeVdibzdOaUNWcVF4RExjMTV1WENqZXpGU3Q0RlV6UGxzV3RMSS16MW1vOUd4b1hfZkl4WXUzQm82UDVzNjRKd2NSVzM5LU5LRlViMA?oc=5",
+       "source": "News24",
+       "published": "2026-12-09T03:44:12+00:00",
+       "summary": "",
+       "tags": [],
+       "closes": null,
+       "countries": [
+        "AU"
+       ]
+      },
       {
        "title": "Meta Blocked 1.5M Teen Accounts Under Australia’s New Social Media Law",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDlrYUpXZ2Z5MmRiN3RCdllBMzlMUk1KTG5xMzY5YnUwZnlGRENVRTBEOEFxY0VWSHZ2WHg4Z1lMSnJLQ0tUcUFScWc5OE1NN21DUHRwbEFiSFBHNmlWS0JGa0tVQ1ZSOVY0cVUwVzJpVUJuSGotWUtqVlBkSUhNOVVIQTlhT0tYcFNSZ1VZZllCVE4waVIwOW1XOGs2eEk?oc=5",
@@ -1738,22 +1743,25 @@
      "name": "India",
      "stories": [
       {
-       "title": "Govt mandates 15% IT spend on cybersecurity: MeitY secretary",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnNhTGJERHZxQ2hJclZ5YVNfaV9CWU9zSldoQXVYdU13Z1hGV2RxMWxna3o5RHZxYjZuRXVONDl3VURrQ3d2bFJlV3BYcEo3WGNVQjRJcmpqcUVUV0NocG5tR1l4VU11RGFMMWpIZmVUa2FJMDNDZ2VRNE9jZkN2bWlhVzRuRC1qRllJRUFTYXVIdnFhU0tXeFg4TThEMnRZTHhzT1RTRlhRXzBlOE9VOTBrZ043TkwxWmpDUG5iaGo0MGFZbXZFQmpLQ3ZWeExFZGpr0gHTAUFVX3lxTE02c2FMYkREdnFDaElyVnlhU19pX0JZT3NKV2hBdVh1TXdnWEZXZHExbGdrejlEdnFiNm5FdU40OXdVRGtDd3ZsUmVXcFhwSjdYY1VCNElyampxRVRXQ2hwbm1HWXhVTXVEYUwxakhmZVRrYUkwM0NnZVE0T2NmQ3ZtaWFXNG5ELWpGWUlFQVNhdUh2cWFTS1d4WDhNOEQydFlMeHNPVFNGWFFfMGU4T1U5MGtnTjdOTDFaakNQbmJoajQwYVltdkVCaktDdlZ4TEVkams?oc=5",
-       "source": "The Times of India",
-       "published": "2026-12-08T13:07:00+00:00",
+       "title": "AI Security, Governance and DPDP Compliance Open NEW OPPORTUNITIES for SIs",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlF0amlEYzJpbXhOdGhCU1huMGJ3OHNrQ05mVFh3dy1GM3lYa09TWVhPMG9oa2YzNVd4d05tSW1ZREdBQnU5Z2I0WnVtSVdFTjEzOFhybl9scGI4R1Z4Znc5TkJPdnkydmxBc3BpQUZaOXhDNFlFU3UtTEZ4anZZUGhnUlh1X2drdlU5T1VHSTRhRFZVenMySlVOc2hXbnR3SGRnTzF6WQ?oc=5",
+       "source": "varindia",
+       "published": "2026-12-09T07:07:30+00:00",
        "summary": "",
-       "tags": [],
+       "tags": [
+        "AI",
+        "Data protection"
+       ],
        "closes": null,
        "countries": [
         "IN"
        ]
       },
       {
-       "title": "MeitY exempts national security-related content blocks from takedown notice rule | India News",
-       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTk1BUUgtVlJPOG5FUmRJbFFDVElGTWJyVF8wdzdSSFZlVGN6ZjkxdnRPRi1CVDhvcGNWMEpfYjZWWk5hLTdjSVFFc1hsdEg5MmgxVEVIVHN1andjTDloQnFIei1Ya1EzdU1paVhqYnB0OHdmTVlPeGxFTFI3ZUwtQXdrSWw1MV9EWURfbnJOSXRFd1RIQlo0OHFqWjlzM3BfVHdwWG5pbTBGMHU4OXNkQkhnbnFpaDZBVW5TS2JLVW5sa2lJQ0NraW5VYlNSbEV0U1ZIemdIemM3RG_SAeABQVVfeXFMTlg1MXUxTWdmc0ZfR3dGVHZ1QktCamMzd3hMbjcwdlZBTzdDRnppUC1FYzBidmNYeEMtVWFubENVb1RoN3RyZFFIQml3ZXBjc29nMU42NDN1UkRxbE9XaDZvVlk2eENzWmNwOXRZYlozN1hQaWl1R2dRcTNZZ3U3dXJteWMydWZOWVBGMVYzNnc2SXN2Vy1Oa2FVaURkcGFNWWdOaG9WaUJtSXREbngwZFpPYzV1Q3k5UkQtVkdQX1BCWGZxMHN4X0taQnBwV1kzZE9fNVRGVkd1Sm9jVWxBVFA?oc=5",
-       "source": "Hindustan Times",
-       "published": "2026-12-08T10:23:15+00:00",
+       "title": "Govt mandates 15% IT spend on cybersecurity: MeitY secretary",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnNhTGJERHZxQ2hJclZ5YVNfaV9CWU9zSldoQXVYdU13Z1hGV2RxMWxna3o5RHZxYjZuRXVONDl3VURrQ3d2bFJlV3BYcEo3WGNVQjRJcmpqcUVUV0NocG5tR1l4VU11RGFMMWpIZmVUa2FJMDNDZ2VRNE9jZkN2bWlhVzRuRC1qRllJRUFTYXVIdnFhU0tXeFg4TThEMnRZTHhzT1RTRlhRXzBlOE9VOTBrZ043TkwxWmpDUG5iaGo0MGFZbXZFQmpLQ3ZWeExFZGpr0gHTAUFVX3lxTE02c2FMYkREdnFDaElyVnlhU19pX0JZT3NKV2hBdVh1TXdnWEZXZHExbGdrejlEdnFiNm5FdU40OXdVRGtDd3ZsUmVXcFhwSjdYY1VCNElyampxRVRXQ2hwbm1HWXhVTXVEYUwxakhmZVRrYUkwM0NnZVE0T2NmQ3ZtaWFXNG5ELWpGWUlFQVNhdUh2cWFTS1d4WDhNOEQydFlMeHNPVFNGWFFfMGU4T1U5MGtnTjdOTDFaakNQbmJoajQwYVltdkVCaktDdlZ4TEVkams?oc=5",
+       "source": "The Times of India",
+       "published": "2026-12-08T13:07:00+00:00",
        "summary": "",
        "tags": [],
        "closes": null,
@@ -1833,6 +1841,33 @@
        ]
       },
       {
+       "title": "MeitY cites developments in advanced AI models as consultation paper delayed | India News",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSkZGaWhiNTBkdW1OX1ZMTDcxc1EzNm1SaFI0dGpyWHZoT2NfODBwWU80bFRjQlI1Z1piVW9qRWs2TWhQQUVtSjRrX2hNVzVlb1ZZOGhac0VnSWNScHJEYjVzVXJiZ2pPU1FpX3B2YmZ0RmhuMDRHN1pqZmxTdXNGUXQteE84eVZpb0Y5cGJxUnZwdU1GSHJqUV9vRGhKZ3ZzWU1uVzBZOGk4R0p2eGViVkZicVgxR1l2VU9kUU1nNEIwVUhEX1ZocTZ6WFNmRXhha28xVFN30gHbAUFVX3lxTE0xVi1EZ2plZG5mUFd6RUdHQzYyUW1UUkY3Q0pxSkR6dGUwcngyNm54NEpQQnQyODBvMGhZdXhkNU5qS19wRHRpYWwxT0pTM3VvLUtLTXhmMDMxZUh1UHppQm5tVlBCN1Z2SWNwWmdKM3VtMk5za256UHdERXNxS1ZzMWZEMWV6NzdjZk9WeE9zMkk1Uk54SVFnYmo2eGcwY0tLdGc5SWFGRk1pS3lJenZXTlp5SFlFTTU0c0hjbTZCX1BkMDhwS3NpaEc5TE9KYU9iakhWSEhNTlZ2cw?oc=5",
+       "source": "Hindustan Times",
+       "published": "2026-12-06T10:09:16+00:00",
+       "summary": "",
+       "tags": [
+        "Consultation",
+        "AI"
+       ],
+       "closes": null,
+       "countries": [
+        "IN"
+       ]
+      },
+      {
+       "title": "A hacking group's orders named an Indian toll plaza. NPCI, NHAI and CERT-In have not said a word.",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcncyc3NMa1d4RHpvVzJWMVFDX0w3d3E1cHpuT0VlZXlHUTlQLWVyejdWejRuVC13QThPUXJLa2xfMDhFZ01BQ29FRG5WUW5rdHF0clhST0pjUHBFRHBINDdYT1pYcEtuZEpOR2xZTEQ4cXl0S2laWkpmVENqMHNMeEJQM2tlZmVYaTVXTGh3SjJZSkxjcjlCSS1jNzZIOWtNY2EtTzI0bTU3aFN0RVlFWlZUSy1IdDZ6cTRfZkJ3?oc=5",
+       "source": "Internet Freedom Foundation (IFF)",
+       "published": "2026-12-05T06:16:30+00:00",
+       "summary": "",
+       "tags": [],
+       "closes": null,
+       "countries": [
+        "IN"
+       ]
+      },
+      {
        "title": "The Systemic Risk Question: India’s AI Security Auditing Guidelines (2026)",
        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDRCT1hoVUFoM3d3a3JZejZIRGNCNmlVTkZ2RVB5WS1uQWY0UDZlRGMtcU5LR3hGNTFJSDBhTEtETUdqV0FDUzAxQ2FuMU54d3pibFc3ZVB6eVprdzZJUUJ1dm55UXQ2WU14elhWU29ZX2xwUl9kaE1uRkJrQzlQT1dGWFdFdEpoeVE?oc=5",
        "source": "IMPRI Impact and Policy Research Institute",
@@ -1906,6 +1941,20 @@
      "name": "Regional & Global Bodies",
      "stories": [
       {
+       "title": "From AI Data Centers to Power Grids... South Korea and ASEAN Broaden Economic Cooperation Horizons",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lRG55cUp0SnNZLXJ2Y2RCVzhqb3pBTzc5SW5iTFhmUE9JRklCa005eDdONGMyZE5GSmlVQ3dGSFowUzdzSlhwNVc5SERVYmdxbW9nZEZaRE5Yd211T0VsLWhrTHI?oc=5",
+       "source": "아시아경제",
+       "published": "2026-12-09T00:29:33+00:00",
+       "summary": "",
+       "tags": [
+        "AI"
+       ],
+       "closes": null,
+       "countries": [
+        "KR"
+       ]
+      },
+      {
        "title": "ASEAN Leaders Call for Regional Cooperation to Tackle Online Recruitment Scams",
        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1ZScnJsbUxBbmI1ZlFENjdKZzlVb01EckRKaVJyTVowRkhZNmlibU4zeXZDZzAwSTVYZV9zbGllaWlNbmJyUnN4VmhkMnFfT0hsLTNjSmd0MEJKV3ZEVkFVbkthUmxnYWJsYkFNNWhTSGNlUGtWX3ZIRmRvUXlqNEIxWXRxdzdmU0lTWGRSSXY5ZjFpcGtuTWlLLTNFUTBLQThtZVAtRWpzNUw3Uy1KNmdYYXVNRnN3bWZfdXZxX1ppc2IwRTN2c9IBzgFBVV95cUxQYlRMR3JvdTNPcHlueWoyR0hsMXByaVFxVGZNVWpndEhwUnREbDluZWR3WVZqT1ZFUXpneVNISV9nWUloNzZmanpITEZGa1MzSVg1LWotNVRWaU9nR1hFekw2SFpfNjlsR3RpWG5RdkpXMWxQU2NXYUdrWERWZFN4Q0J2b1oydGpaZVVJX1M5YmZJNWZXbWFTQTZWdDFCR1l1M09obFBYTmc0dUp5V2hneTdTVW9MRzVQUHhyNDR5emJiZFRreXZxTk1pdGI1QQ?oc=5",
        "source": "Devdiscourse",
@@ -1941,6 +1990,32 @@
     {
      "name": "Telecom",
      "stories": [
+      {
+       "title": "Australia warns of AI-fueled cyberattacks after major data breaches",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2Q4WmdtMXJJX3daMUlJZ1Q5bHdoaWw5NnlMZ25MRUV6bC1WNkVvTVI0US1heUg4RXI5aXN2RDV3ZlRjUVZHNk9zbzVueEVKZFF5YzR5VWpxYkdPZ1NFVWt5VXgyVXdWNnFLamVGNklsaTZ5c3ZLejR1bEFjejJGYldCSGItVkdXTDNKczMzQl9ySjdqMlVCb3drZmUzaFNDZUE?oc=5",
+       "source": "samaa tv",
+       "published": "2026-12-09T06:17:42+00:00",
+       "summary": "",
+       "tags": [
+        "Telecom"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Atlas Kitchen cyberattack exposes diner data at four Singapore food and beverage brands, triggering scam alerts",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdS0xUklNYlJHeEs5SlVDbFZjQllfQ0VZdjFBWUJTU2FnZThVUTJxT3o5SzFlNDNqVVA0YVFwazBLQzNfank3eE1KTGdaLTdUa2t0ZVNFTE8zZ0hqaUZIQVYxTGZkSlNHcy1NX2toX1lLcDZXUjhiWEFWVWU0Z0JnWk9TN1V1NXF0UWVaRklCWW5XNjlJRmlaU012U28ydFZyb0k3R3BOcW5yRmwwZ3Z4b1hvd2FzMEFPZU82UEo4bUZ4MGhfbzdWVGUtNklJZktfM0VGazV0aHF2YkdQV01VaThUUkpfOE5DTDJB?oc=5",
+       "source": "The Online Citizen",
+       "published": "2026-12-09T05:49:49+00:00",
+       "summary": "",
+       "tags": [
+        "Telecom"
+       ],
+       "countries": [
+        "SG"
+       ]
+      },
       {
        "title": "Korean payment app PAYCO suffers data breach affecting 6 million accounts",
        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tX2p0cHp1RjNzQzJjMmM0a2hQSXhRQTEzamdiV0RWVU5ZZFhLR1l2QlJ1UkZLM29yWnNCSjZnSTRIdkNQRW1fR2Q5ZHljZ1c3VTBfMUIwZXdRYjZrWHVWUkdXRkFaanNPbjJLdTUydnFfZFhOVkN5V0tn?oc=5",
@@ -2018,36 +2093,27 @@
        "countries": [
         "SG"
        ]
-      },
-      {
-       "title": "Cyberattacks hamper Asia Inc, from factory floors to IPOs",
-       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5cmp3b2hWSkUxQzNYYTVWZHBqU211MnlnUG9KMU9kWUVxZ1dQTVB2bklJeU03VWozVTlPc2puM3F1V29OQlRtMUhralFITkdpMWtQT1d3?oc=5",
-       "source": "朝日新聞",
-       "published": "2026-12-07T08:17:00+00:00",
-       "summary": "",
-       "tags": [
-        "Telecom"
-       ],
-       "countries": []
-      },
-      {
-       "title": "Cyberattacks hit South Korea’s LG Energy Solution and NHN Cloud",
-       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSTFaU2F1UUhjcW5zTzFRRk9EWE5JeGM3T2FLNEZsbU1yUGh6RmM5WU8ycHB0RHhTTjVfakd6dTNGZUV4eGc1WGkzbVV2cEdyOFpLODNJM0kwbDF5LTctVzMtUHhVR0FpSmZDWTkwS25kY3pOOU1SU19lSm13eWFpV1I3XzZRZw?oc=5",
-       "source": "W.Media",
-       "published": "2026-12-07T07:36:00+00:00",
-       "summary": "",
-       "tags": [
-        "Telecom"
-       ],
-       "countries": [
-        "KR"
-       ]
       }
      ]
     },
     {
      "name": "Financial Services",
      "stories": [
+      {
+       "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTloTWJkcjFNaTB6YV9adkNnbGVOaHJDRGV6OU95d09jVVRyOEczS0xibEFrUGZhUnlZcGc5ZWxMTldCeTh0MmVFdUxGTmRtTmhNWHdzZ1ZPLTZZeGpXY2hhNUIyOHZYaVpLOWN0SUh5dm5wcDAwcGpCZFZwTmUwSVpXRGpPTGZVbFZMSnBkdzNxRVFUMTkzSkxGV1oybVBJUGZhNE50TVZHd2c3TldkSXFZdnI?oc=5",
+       "source": "Dark Reading",
+       "published": "2026-12-09T02:37:40+00:00",
+       "summary": "",
+       "tags": [
+        "Financial Services"
+       ],
+       "countries": [
+        "HK",
+        "KR",
+        "SG"
+       ]
+      },
       {
        "title": "Hong Kongs banking regulator urges banks to prepare for quantum threats",
        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRUbTZ5NGhqdU96c3VSMmFwc3l2Z1BsSzduYV9Qb0FreE1nS01jbWhLejZwWVR1dmpqcEZLY2IzNnp4azRaLWdHWTJyelc4ZGpsaVB5S0RnVlMwa25LamRPTVFUNnBnU2FQQjYtRWRKeFJpa0FQZTlFYkNRYlJPdTZLa19PWGhNVk1qRHF6V2RTRGFEaVVPY0I3VG1Cd1JSN256MFhQQjJnQ0hkOE9hMnRCcjVEZmFLTm9OYUdjdFlodmQtZ3fSAcsBQVVfeXFMT0NJbFFEV05kTzZFLVpseFFUaEhNMjlQRWFxdHlwX01kdF92amctZEdXVEs4ekdnTjA2X2tnQ3U3REJ2NHVBS1Y3Z3JhaEc4eldIWkE3UlU5UGR2aXkyWXBCOFNjQThxck92WU52MHB0UkpEdE5hZWNCVl9XNDVQQ0lfZmR5bURmUlcxeXJfSy01cnh2YU55NUNNV1M4NXdyYVplQmRsOUVtdExONkJpR2tmenI5T2ZWai1zUkNyUzJ4aDJDWndkMDBOTVU?oc=5",
@@ -2067,10 +2133,36 @@
      "name": "Government & Public Sector",
      "stories": [
       {
+       "title": "Australia Post didn’t want hack to cause ‘anxiety’ after keeping public in the dark",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ1pqcnVpZFUwN3A5OTZhUFBlUVlZODQzTGtua2pKdG1obzNkVjZERVNvSDVrWFBtZGtuUEN4aU5XR3pfNm01TUJEdEZ1b0hnV0c4SzdzNnhUQ1JLbTg3ZEJUcjRzc0NjZURGeF9leFJsT2VhV0l4VXJKWk9FVktRdG1OOXJvM1RqV2d4dzczVGR3LWU1dnhTaklBX0Q0VG1iODZUd0FYbFNLb1BUOFRvWWF1eEY?oc=5",
+       "source": "Nine.com.au",
+       "published": "2026-12-09T01:26:46+00:00",
+       "summary": "",
+       "tags": [
+        "Government & Public Sector"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
        "title": "Australia Post Breach Hits Five Million Customers and Staff",
        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55WGdxTTU2aDUxOG41REd1ZXNoZDM3QWZrT1J2Qll5N2JBcGZSUmFVaUN6MVhTeWpXUUllS1dodzVSMXdGUGhHYi1ORGs2M0NyWGZodm02UkU2MTVoOUxqelZMZzNQVHNkVmc0UnFEQVdTM0U?oc=5",
        "source": "Infosecurity Magazine",
        "published": "2026-12-08T14:30:00+00:00",
+       "summary": "",
+       "tags": [
+        "Government & Public Sector"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "Australia Post has serious questions to answer over delayed hack response, says AG",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUMtZFRjM3lmR1l1X0VaNWVFYy1mZlhQNFRrYVFSUWpzWWttbWFVMVNYWVk3NEsxcG40SWpqN0MzLUpfenN4YUZCRXRMaC1tc1REdEV3dGIyRFpYYzVsZW9pdW5SSXF0NmRIdy02NmcyNFNpUGs3enIxM0VRMVBzd1g3QzJDSkg5enFOWVpoR0RVVmpPRnUtZW0tV0hHcDBvcF90QWhYRmZFdTI2SzRvZ1VGS3I3SG4xcmpKTEZSejZNTnNJRUJ4ZDN3?oc=5",
+       "source": "SMH.com.au",
+       "published": "2026-12-08T09:47:02+00:00",
        "summary": "",
        "tags": [
         "Government & Public Sector"
@@ -2084,6 +2176,19 @@
     {
      "name": "Energy & Critical Infrastructure",
      "stories": [
+      {
+       "title": "Cyberattack Raises Red Flag on South Korea's LG Energy Solution Credit Rating, S&P Warns; ESS Disruption Is the Wild Card",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByd2JGT2VfZVh0bVBmMXU5NE1EV215dmdmbU9HSmpnYVhfeGYtcUlEeGNZclc5ZzZUX3BGcEhVWUJRRmZ1MnVZYUxUSFlsTG45Z2JZdWhfRVJMbXJNU3lnQW16WFRSd29JRlliWDNZSkFJbnN1dnc?oc=5",
+       "source": "BigGo Finance",
+       "published": "2026-12-09T06:06:00+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "KR"
+       ]
+      },
       {
        "title": "Korean clinics, factories emerge as ransomware targets as AI empowers hackers",
        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93LW13VUVkcURGX3kyZW85NGpkZlg3b05NLTVfUkk1LWxGMXZYWUF2Vi11ZkMyMlZvVm9aVThKZGZSZldwQUpUV05TRlNoMUxuTG9PenplUWlXZU9MLWNPcV9lYlN0M29RWkQ2NF9ROA?oc=5",
@@ -2115,6 +2220,19 @@
        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHFQZm9mVE1UZzhmVWxYaXRyY3BOeVhobkJibGJoeEY0Qk8tU3lhd29DX1h4TkpraFcyYjk4M0tLOHhYX3pPY1duM29PRVg1d1ZZNVBPeTlLNzA3QTVLYVdxMUxobmhUcmRjQ0tPTGhlRVRwRGdfRVN4UGdpbFBHdkdkeE1XeE1yMlBTSm9Yc0lpSVVYMDdlME5reXdyYVhHWFE?oc=5",
        "source": "Seoul Economic Daily",
        "published": "2026-12-08T02:18:40+00:00",
+       "summary": "",
+       "tags": [
+        "Energy & Critical Infrastructure"
+       ],
+       "countries": [
+        "KR"
+       ]
+      },
+      {
+       "title": "South Korea’s LG Energy Solution partially resumes production after cyberattack",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVXdZZm96Q05JY1hoMmdDODFpZVBjM1NLcU5NN0VHaEtwOEVaMENjZjBqLXNhSDNfU2xBVlBJRWxQN2YyUDNfQy1hc0RqSHV6ckZzYW1KWGszZk9rZlh6eml4eWsxd1FVMGlMRTRzdnR2LXNGdnA3NExmYmh5MnB5VEV0MWpsY2NFc21RRUhycFRSQW43WE1BdnctcnRWeURQbHFEYXBCbmsxb0lNWmZmRGx1R0s1T2U0UDJQQ3V3?oc=5",
+       "source": "Anadolu Ajansı",
+       "published": "2026-12-07T22:32:47+00:00",
        "summary": "",
        "tags": [
         "Energy & Critical Infrastructure"
@@ -2161,38 +2279,49 @@
        "countries": [
         "KR"
        ]
-      },
-      {
-       "title": "S. Korea battery giant resumes partial production after cyberattack",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWZtUFVBTlFnWmUwWUVhNWFpN2h5RmVhaW15Mk93azQtbElmWk1xUE1IWnJqU2p6Qm9CQjdBbmlpZ1lpQ0NjTkpaU2QwYV9FaGNOOTRrUHpRSFpxdDNUQTBoWmx1aGsySWJ4WnEyVkprQXZwYzNYeWxqV2gtWi1fN3BjNFZYM29MZk9LNEhOYnhoRGlGc3Y1bDJoX0NpbHFfRllVdVRMdUNxVTJmRnc?oc=5",
-       "source": "thenational.co.za",
-       "published": "2026-12-07T10:30:00+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "KR"
-       ]
-      },
-      {
-       "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJ5aDBfZndBdjdOT21yYWxvYlhKNVpJZ3NEVWhfejBZVm5OZWtudDhPYzNJR2d2TU5jWUtaeWo3MkpfR2o1aGswVy1VWEZncDdTU1NxU0FjdDJ0MGt2eUFXZjBaVDhCTnNUelpYbDRWdVM1eXI2TVZmbkhLMUtTTExWb2ozRGxoTDhBclVYV2N1ZHB3QVFTVm51SDROQnNabVY0Q0tZTnVJSm1YOVVKaENVQQ?oc=5",
-       "source": "Bloomberg.com",
-       "published": "2026-12-07T10:18:18+00:00",
-       "summary": "",
-       "tags": [
-        "Energy & Critical Infrastructure"
-       ],
-       "countries": [
-        "JP"
-       ]
       }
      ]
     },
     {
      "name": "Cloud & AI",
      "stories": [
+      {
+       "title": "Cyberattacks target Munich Re and Australia Post N Coinbase strengthens its Cyber Resilience",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYldjUlE4aDJUMWxwQUVWaEVkVEhTU3JPZmFkSU1Ra1hDcnBJYmpIUmoyWVlwVW9HUjdEMDdRMllURENNenVST1l6YzNueFBxYXFvRG9kbkE1b0ptNVZZbXR0M19NcFZTM0xFaWdkUUlpRnNvRzAxdllFUHh1UVJNU0RTLXY5ODBHUHozQXhTa2c5OWx5WWxCRVloS1V5aE10QXVLbXFLdFMyeXhzVEN0N043QTBDdUxEMl9QNW1haEdsRFpsejRteS10aGY?oc=5",
+       "source": "Cybersecurity Insiders",
+       "published": "2026-12-09T06:46:19+00:00",
+       "summary": "",
+       "tags": [
+        "Cloud & AI"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
+      {
+       "title": "AI Costs and Cyber Risks to Reshape Asia-Pacific Cloud and Security Investment in 2027",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYVFWaHNNU0xoYUVaQTFmdm1Jamc1Y1lpcFN0bnJhUG9kbjlKZGhndUpaRTU2VDNKdVdwUktyWm5JYTJoUUx2R3Jab1V2bDI2S25RN0tkVV9wRXRwazZDS2NJZWtqUVNvLWgxTXI1XzBHdmRZa2VEYnVfaXFqeHl5Wl8xRUM?oc=5",
+       "source": "CXOToday.com",
+       "published": "2026-12-09T06:45:35+00:00",
+       "summary": "",
+       "tags": [
+        "Cloud & AI"
+       ],
+       "countries": []
+      },
+      {
+       "title": "AI-Fueled Hack Wave Hits Australia as Woolworths, Australia Post Breach Data",
+       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03TmZiTmFXVUxJRnZSd2NxRFpScEZuc1JibDZPUzF4NU5GaC0tdkdoOGNLWE9VUXVHNFJ1eVdxU1F5N2J6Z2VrbmVob1RVS3UyMklaaGIzbUVCc2tHdllmNTJhY0cyRGxwVXBESGduQ01sMFJRN1E?oc=5",
+       "source": "BigGo Finance",
+       "published": "2026-12-09T01:25:00+00:00",
+       "summary": "",
+       "tags": [
+        "Cloud & AI"
+       ],
+       "countries": [
+        "AU"
+       ]
+      },
       {
        "title": "Australia’s Cybersecurity Industry: How AI-Powered Threat Detection Is Changing Digital Security",
        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaTBwUEhHUjNrUW9sNlQzUU9vci1tMllhTFNaQTlSNVZvaTJUdmlIQWxISHZBdlFTVlRoRGE5NFo5STcxQ3hrUzVOVVdBczZsRUtfbGt0N25sY0I0QkxKeFZHNWEyQ2V5dlZKOEdmUjl6ckVsc1gtM2NuYlV6REdsM0tZWXBSLVZmLUo4ZW92aDRyRTUxZHlEUW9iQXlrNkdlT3B3NzdmUGtLa2dZY2xaZ3BfUUc3N1hqMlFUTnhIcm9wa01ZQ24tYkU0YVhNZ2E1S1c0OVV3?oc=5",
@@ -2207,16 +2336,16 @@
        ]
       },
       {
-       "title": "Australia Post Data Breach Exposes 5 Million Customers and 335,000 Staff",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVpkdTktbkhoSkNVWVhZZmxkcllGdVU0RmVRdkxncDdyYXFPVmVCcUljTTl2OE5zWllMOEZzVXpHc1V4VThldlpDY2kyNVRFX093NmU4UnlFTHN3dnd4UDBYdTZnb2xDbUFJR0pyb2xmZTY2OWpiOGwtVVFyZzJEcEhtbUV6VnVMc2txV1NteURtZmdXZzNGT29ESm5VVmc?oc=5",
-       "source": "أراجيك - Arageek",
-       "published": "2026-12-08T12:25:45+00:00",
+       "title": "Post-quantum cryptography: India starts bank security rollout",
+       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGhSZ1g0ejFCQ1BjNEdWMFBWQnl0eUVHeEhVYUhuV3R1Yk9LQU5IT1pfTmRaUlZmclJZYkxSckd6blIybmxBNVlWeUVvcWpnQXYyM3Qwcml3SEdBdGFlaUloV2Nyc2NBR3d5VkxEYzNtMlVENTRnTEhhRXNTczdEUXNR?oc=5",
+       "source": "YourStory.com",
+       "published": "2026-12-08T11:51:08+00:00",
        "summary": "",
        "tags": [
         "Cloud & AI"
        ],
        "countries": [
-        "AU"
+        "IN"
        ]
       },
       {
@@ -2247,9 +2376,9 @@
       },
       {
        "title": "Australia's Megaport halts share trading after security incident at cloud computing platform",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY04wenZNUjZseUV5TlMtdW1uYWxpOC1kNldlSEx3VUhCWEpheGx6TjhOX0V1aHVhT2hiSG1wX19wTEFIUmhiazlVbWQwNFM3eTQwcEZMaVhyNXRMZ3FwZ1ZSakF6RllzSXQ3QS1fNm1ERW51Z3VZc2tQVHRhZHg0YlVkei1iNS1Ma1VpN192cE92YmN2WEg2Rmc0dEdiZHM2NU00VUdtZnNnMVQzZDJnNnZGWW1ZSjFnNkw0Zjc5ZEJLR3hDbWY2c0x5LW9pR0l5X1ln?oc=5",
-       "source": "CNA",
-       "published": "2026-12-08T04:20:55+00:00",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHJ4VlUweVdONmVsTTdiMVdMSHdSWjhPWmtqcmJnM3RCTi1Ob09BTHRWZUhkVHVGdkZYZWo1WHpZTTB5bXlXV3dkUzQ5R0NqMTBVYTdMTWJTbG4ya0tVU01SbDlMU0YwS2pDZjJkVkNPQ2hybWE2RjdUZGFHUTZEMmlvNlpxOEYzbU9MckMyYUpzUjQ4RS1iUW5HQTZOTGYxN3RRYnVaTWtZUFdmUlBwOXN4enZNUXpGNnVLN09MbnhuV0RTc1dnaGhCdHlBbUx3YlNvaXVNVHNlN2VVSnlQaTZCZGZULUkwcHlodUczam5CUC02?oc=5",
+       "source": "TradingView",
+       "published": "2026-12-08T04:18:00+00:00",
        "summary": "",
        "tags": [
         "Cloud & AI"
@@ -2257,43 +2386,6 @@
        "countries": [
         "AU"
        ]
-      },
-      {
-       "title": "Australia’s ASD Essentials Expands Cybersecurity Guidance Across IT, Cloud and OT · cyber.hendryadrian.com",
-       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14ZEFRREhQTURNQldJQXMydFdjRE1QLWVRS1VUNndtRUNFN2c2LXRicGFKOFhRVzlJdmtv?oc=5",
-       "source": "Howl.Link",
-       "published": "2026-12-08T02:55:22+00:00",
-       "summary": "",
-       "tags": [
-        "Cloud & AI"
-       ],
-       "countries": [
-        "AU"
-       ]
-      },
-      {
-       "title": "AI fueling Singapore's data breach wave surge",
-       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pejIzeGVQbTh0ZGJiMmRYbEZ4SF9WNWpqM0FHLWlMc290WDY5OHdpRlRhRDM2Y01LZkk1NGkxSWJmZC1IekJyUWluUlpRNEZWWkJMM1FjUHRTcVZnc0hlTVZ5dnlRbm9aNmFyd0ZQWWZNb0ZxdlMyZ1dFWHlvQQ?oc=5",
-       "source": "China Daily",
-       "published": "2026-12-08T02:23:17+00:00",
-       "summary": "",
-       "tags": [
-        "Cloud & AI"
-       ],
-       "countries": [
-        "SG"
-       ]
-      },
-      {
-       "title": "Netskope taps ex-Google Cloud security exec to lead APAC",
-       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2dicjVUeElIbVZILTdMbkdJY1dCTzBndVFLbklwNkJjejBiY1FTdEEySHBkU05hOXdEaTlXcENDMmM5UDJ2RElRSDFfaC1LWk9uNUV3eHlrSEZBblZrMVNMa3ZobFlvMzdmMjVVUjdVUDZUaGQ0YUZwdjIwQ0Npc0dfSDByVzh3VjNRRw?oc=5",
-       "source": "Tech in Asia",
-       "published": "2026-12-08T01:21:00+00:00",
-       "summary": "",
-       "tags": [
-        "Cloud & AI"
-       ],
-       "countries": []
       }
      ]
     }
@@ -2305,16 +2397,29 @@
      "name": "Watchlist",
      "stories": [
       {
-       "title": "Telstra’s space villains strike back in new network security campaign",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORWQ0Q083a2xIcFZTdmJoVEVha2lnR2ZzckRYc2pNcDBQQkhGRDFhRTVNMU9GRDVYNXVRS2VQTjMyaEVMTzlpMEhTSTdhazcybHRlRmRKN3g2NGxrZkwtekNJcHZZLUFra1F5S0xOZjZ3QjZtbjJBRTg1MTV3OEZicHB4aTN1MlVwdzB4OXEtUS14SkhZV3g4clBJNFpEXy14d1JOd1NaYWV3UGFJY1B2WFlXNHRWeHMyei1pVU9QdmttTkN2WFQ5dGhITmJPSS1iWGp3?oc=5",
-       "source": "Creative Review",
-       "published": "2026-12-08T09:01:49+00:00",
+       "title": "Independent Telstra Speed Test Adds AI Outage And Router Diagnostics Ahead Of Christmas",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaDRlb01LandRMzFKTzdiX1M2RzdLWUtaM3hVY21iVVg2MXhjdzFQRjVjbDByTzVkU295aUUtYkdpMlFJdm5FYUJtNGl5SDRGUXEtSWpJMGd4NzNKV0s1cnI4bl9XVnp6SHFmb2Ewbzg3aDN5cTIzWUlHTFY0TzB6RndGNEF6anhiWjRZRzhGWHEwM0tHMEdrQlRGdjZCNnBBYjNMOTd2Zk5xSFFmV2wyOUlR?oc=5",
+       "source": "SMBtech",
+       "published": "2026-12-09T06:51:44+00:00",
        "summary": "",
        "tags": [
         "Telstra"
        ],
        "countries": [
         "AU"
+       ]
+      },
+      {
+       "title": "Dialog Axiata brings Meari smart security camera range to Sri Lanka with ZoomTech",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGF3WF9Oa3czdmNJM2tObHdyTHE4dURDQlk0MDI5SHo4clRGUVBPNjl0Q2psLXU0bG5MaE5kUTYzZDVPWC1qVXM3TW9BT1E5ZFFUdjJYRkNiTlhvM1FNYmZDcGpsS3JmYUNVckVyUXUxQmhHTE9rRGxhYmdjUV81OXZtQjExVlljQ3pFakthSTRaM3lHUUpDRFZzV2wtRm1wY1NYWWFjYUg1V1kwUW1ZZE5tb2JrbVhRdC1tMFZUV29GUQ?oc=5",
+       "source": "Telecompaper",
+       "published": "2026-12-09T06:40:35+00:00",
+       "summary": "",
+       "tags": [
+        "Dialog Axiata"
+       ],
+       "countries": [
+        "LK"
        ]
       },
       {
@@ -2344,6 +2449,19 @@
        ]
       },
       {
+       "title": "StarHub partners with Eset to offer cybersecurity training to Singapore SMEs",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmxiOC1uQ1lETEV1SC1EbWJjNjNIRXBBUXJaY05YZC1LMjhVVTBrUEhiUmRtX3FLcllHYVEzVDk1blZpZ2prZHl2LWJSWXdkd1BuSVBWUW5BbmRMRHFvVHpaVk5SN0V4RnA0M3RESGdVZ1VLMEdzbVdDQWFvOHFRVk1MSE14dUhrYU9lZFBzakc4RnIyNV9LQ0pMMlpyMkl0cjFhZTN3V2ZEOHZOeWNQN3NxNGliQ0pwN3cw?oc=5",
+       "source": "Telecompaper",
+       "published": "2026-12-07T06:19:12+00:00",
+       "summary": "",
+       "tags": [
+        "StarHub"
+       ],
+       "countries": [
+        "SG"
+       ]
+      },
+      {
        "title": "Telstra outage: another south-west mobile tower will be taken offline for works",
        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzR3dVI2WEdLeWVFQmlqdjFZdTV1SHZBa3hrZUJvbUp2UVZTYTZxU1RvRThBTVcwbklzTG83YmpMaG11LU9zcGdSNFo2S1QzZEZJb0tDWUphX3JPT25WaGhSYlR2Y0dPVUNWZTZYV1U1NjdKQVNuNHlyS2g3eHVLSXloalB3QnVHTkk4NVgxRk9vemZKalRDejJNWDlvZ2h6SzhiSFk2X0E0eWM?oc=5",
        "source": "The Standard | Warrnambool, VIC",
@@ -2361,19 +2479,6 @@
        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSlhUQXVFVDFmSl8xUURkaEhTVWx2emIycHhDelZITVlOeVRzM01ZTmpqYzZ0MEhaWFdTZFI5V1lYMFBzUjRSajg3aDRJcENwRWw4ZG9RWGJyYi1kUUQzb1JBMGNEMXIyb3BQRGItcTFxZWtBblZ5cDhFdEtMRm03WDZrZk54MU1Pam95bVdHMHFPVnVBZUNjMUhWTVV2ZC1vSWpnLUt5dE1ibHRLY3FjbFl6QWJQS09acmsyTFNVb1puekZmdjVET2FPeW9KSW9BVjNNQTZYMVMydkRva3FkN1hYSDZlQ3YwdmpVQ3FKdk1PQQ?oc=5",
        "source": "Media OutReach Newswire",
        "published": "2026-12-07T02:00:00+00:00",
-       "summary": "",
-       "tags": [
-        "StarHub"
-       ],
-       "countries": [
-        "SG"
-       ]
-      },
-      {
-       "title": "StarHub sells its remaining 38.92% stake in Ensign to Temasek, ending an eight-year cybersecurity venture, company says",
-       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbTJIZnhiUGg2OXR1emJyZDN4Nm1iOWRwcWF6S2h0aG1vcGdydEtKbVFCTTZZVHphSHkxejdIc2JzVmlTQ2UzMkl0WFd5SEVTd2l0X096TElJcnlXWkdzMGRqQ2tIRFlXeUIxellaSjlBRU14T0ZzSEljb0RwbjBwVUZTZUZfU1lkbkluM2JnYlhnNmxSaldVaGcxcUZzeUhkcTIxZnZuem9PcGhwZDlRUkdjb1d6WGpWN3UzYzc1cXFMb0lHT3JRdld4S2wtVG5xUHZPVER2MmdvWEhXREgybzNUSnQ?oc=5",
-       "source": "Dealroom",
-       "published": "2026-12-05T08:38:46+00:00",
        "summary": "",
        "tags": [
         "StarHub"
@@ -2547,7 +2652,7 @@
     {
      "name": "Dialog Axiata",
      "country": "LK",
-     "hits": 0
+     "hits": 1
     },
     {
      "name": "SLT-Mobitel",
